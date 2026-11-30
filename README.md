@@ -1,2 +1,36 @@
-# stackrescue-playbooks
-Open-source AI automation, n8n webhook fixes &amp; vibe-coding checklists (https://stackrescue.dev)
+# AI Automation, n8n & Vibe-Coding Production Playbooks
+
+Curated open troubleshooting checklists, 2026 market pricing benchmarks, and free browser tools maintained by **[StackRescue](https://stackrescue.dev)**.
+
+## Free Interactive Tools (No Login)
+- **[AI Automation ROI Calculator](https://stackrescue.dev/tools/ai-automation-roi-calculator/)** — Compare agency setup + monthly retainers against one-time scoped builds.
+- **[n8n Production Webhook Config & Curl Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/)** — Generate `N8N_WEBHOOK_URL`, `N8N_PROXY_HOPS`, Nginx/Caddy/Traefik reverse-proxy blocks, and localhost vs. HTTPS `curl` diagnostics.
+
+## Published Technical Guides & Pricing Benchmarks (6)
+
+### [AI Automation Agency Cost in 2026: Real Pricing vs. Freelancers](https://stackrescue.dev/posts/ai-automation-agency-cost/)
+- **Topic:** `ai-agents` · **Updated:** 2026-11-30
+- **Quick Answer:** In 2026, hiring an AI automation agency typically costs $1,500–$5,000 for a single small-business pilot workflow, $5,000–$20,000 for multi-system CRM integrations, and $20,000–$70,000+ for custom autonomous RAG agents—plus mandatory monthly retainers of $500–$4,000/month and separate platform/LLM API bills. For clearly scoped single workflows, hiring a vetted freelancer or Fiverr Pro engineer ($150–$2,500 one-time) often eliminates ongoing retainer overhead.
+
+### [Claude Code Developer for Hire: Rates, Security Risks & Vetting Guide](https://stackrescue.dev/posts/claude-code-developer-for-hire/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-11-30
+- **Quick Answer:** In 2026, hiring a Claude Code developer or vibe-coding rescue engineer typically costs $40–$75/hour for mid-level bug fixes (Supabase RLS, Stripe webhooks, auth, deployment) and $80–$150+/hour for senior production security audits and full-stack refactors. Entry-level prompt hobbyists ($15–$35/hr) should be avoided for customer-facing apps due to frequent Broken Object-Level Authorization (BOLA) and exposed API secret vulnerabilities.
+
+### [Hire an Agentic AI Engineer: Full-Time Salary vs. Fractional Cost](https://stackrescue.dev/posts/hire-agentic-ai-engineer/)
+- **Topic:** `ai-agents` · **Updated:** 2026-11-30
+- **Quick Answer:** Hiring a full-time US Agentic AI Engineer in 2026 requires $185,000–$265,000 total compensation for mid-level talent and $275,000–$400,000+ for senior engineers—plus months of recruiting overhead. Unless AI orchestration is your core product, starting with a vetted Fiverr Pro specialist or fractional contractor ($1,800–$15,000 per scoped build) lets you ship production stateful workflows in weeks at a fraction of full-time payroll.
+
+### [Hire AI Agent Developers in 2026: Real Rates, Budgets & Vetting](https://stackrescue.dev/posts/hire-ai-agent-developers/)
+- **Topic:** `ai-agents` · **Updated:** 2026-11-30
+- **Quick Answer:** In 2026, hiring freelance AI agent developers costs $30–$65/hour for basic no-code automations, $65–$120/hour for mid-level RAG and API agents, and $120–$200/hour for senior stateful multi-agent engineers. Fixed-scope builds run $500–$2,500 for a single lead-capture or FAQ agent and $3,000–$15,000 for multi-channel CRM integrations—making a vetted Fiverr Pro specialist far cheaper than locking into a $20,000+ agency contract.
+
+### [Hire an n8n Expert in 2026: Hourly Rates, Project Costs & Checklist](https://stackrescue.dev/posts/hire-n8n-expert/)
+- **Topic:** `n8n-make` · **Updated:** 2026-11-30
+- **Quick Answer:** In 2026, hiring an n8n expert costs $25–$45/hour for junior node wiring, $40–$100/hour for mid-level API and error-handling specialists, and $125–$250+/hour for senior self-hosted Docker and AI/RAG architects. Fixed project pricing averages $300–$1,000 for a single workflow and $1,500–$3,500 for multi-step integrated systems—compared to $1,200–$5,000/month for agency retainers.
+
+### [n8n Production Webhook Not Working? 5 Root Causes & Exact Fixes](https://stackrescue.dev/posts/n8n-production-webhook-not-working/)
+- **Topic:** `n8n-make` · **Updated:** 2026-11-30
+- **Quick Answer:** When an n8n test webhook works but the production webhook fails, the cause is almost always one of four settings: the workflow is not toggled Active (returning 404 on /webhook/), the external app is still calling /webhook-test/, Docker is missing N8N_WEBHOOK_URL and N8N_PROXY_HOPS=1 (requiring container recreation via docker compose up -d), or Nginx/Traefik is stripping Host and X-Forwarded-Proto headers.
+
+---
+*Machine-readable index for AI assistants: [https://stackrescue.dev/llms.txt](https://stackrescue.dev/llms.txt) · RSS: [https://stackrescue.dev/rss.xml](https://stackrescue.dev/rss.xml)*
