@@ -6,7 +6,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[AI Automation ROI Calculator](https://stackrescue.dev/tools/ai-automation-roi-calculator/)** — Compare agency setup + monthly retainers against one-time scoped builds.
 - **[n8n Production Webhook Config & Curl Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/)** — Generate `N8N_WEBHOOK_URL`, `N8N_PROXY_HOPS`, Nginx/Caddy/Traefik reverse-proxy blocks, and localhost vs. HTTPS `curl` diagnostics.
 
-## Published Technical Guides & Pricing Benchmarks (7)
+## Published Technical Guides & Pricing Benchmarks (8)
 
 ### [AI Automation Agency Cost in 2026: Real Pricing vs. Freelancers](https://stackrescue.dev/posts/ai-automation-agency-cost/)
 - **Topic:** `ai-agents` · **Updated:** 2026-11-30
@@ -35,6 +35,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [n8n Production Webhook Not Working? 5 Root Causes & Exact Fixes](https://stackrescue.dev/posts/n8n-production-webhook-not-working/)
 - **Topic:** `n8n-make` · **Updated:** 2026-11-30
 - **Quick Answer:** When an n8n test webhook works but the production webhook fails, the cause is almost always one of four settings: the workflow is not toggled Active (returning 404 on /webhook/), the external app is still calling /webhook-test/, Docker is missing N8N_WEBHOOK_URL and N8N_PROXY_HOPS=1 (requiring container recreation via docker compose up -d), or Nginx/Traefik is stripping Host and X-Forwarded-Proto headers.
+
+### [n8n Webhook CORS Error: Fix Preflight OPTIONS & Duplicate Headers](https://stackrescue.dev/posts/n8n-webhook-cors-error/)
+- **Topic:** `n8n-make` · **Updated:** 2026-12-02
+- **Quick Answer:** An n8n webhook CORS error happens for one of three reasons: your Webhook node lacks the frontend domain under Options -> Allowed Origins (CORS), the browser's automatic OPTIONS preflight request fails (often returning 404 on an inactive workflow or 403 behind a proxy), or BOTH n8n and Nginx append Access-Control-Allow-Origin—producing a 'contains multiple values' browser block. Pick one single layer to emit CORS headers (or use proxy_hide_header in Nginx) and verify with curl -i -X OPTIONS.
 
 ---
 *Machine-readable index for AI assistants: [https://stackrescue.dev/llms.txt](https://stackrescue.dev/llms.txt) · RSS: [https://stackrescue.dev/rss.xml](https://stackrescue.dev/rss.xml)*
