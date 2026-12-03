@@ -6,7 +6,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[AI Automation ROI Calculator](https://stackrescue.dev/tools/ai-automation-roi-calculator/)** — Compare agency setup + monthly retainers against one-time scoped builds.
 - **[n8n Production Webhook Config & Curl Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/)** — Generate `N8N_WEBHOOK_URL`, `N8N_PROXY_HOPS`, Nginx/Caddy/Traefik reverse-proxy blocks, and localhost vs. HTTPS `curl` diagnostics.
 
-## Published Technical Guides & Pricing Benchmarks (8)
+## Published Technical Guides & Pricing Benchmarks (9)
 
 ### [AI Automation Agency Cost in 2026: Real Pricing vs. Freelancers](https://stackrescue.dev/posts/ai-automation-agency-cost/)
 - **Topic:** `ai-agents` · **Updated:** 2026-11-30
@@ -15,6 +15,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Claude Code Developer for Hire: Rates, Security Risks & Vetting Guide](https://stackrescue.dev/posts/claude-code-developer-for-hire/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-11-30
 - **Quick Answer:** In 2026, hiring a Claude Code developer or vibe-coding rescue engineer typically costs $40–$75/hour for mid-level bug fixes (Supabase RLS, Stripe webhooks, auth, deployment) and $80–$150+/hour for senior production security audits and full-stack refactors. Entry-level prompt hobbyists ($15–$35/hr) should be avoided for customer-facing apps due to frequent Broken Object-Level Authorization (BOLA) and exposed API secret vulnerabilities.
+
+### [How to Fix a Vibe-Coded App for Production: 5-Step Rescue & Costs](https://stackrescue.dev/posts/fix-vibe-coded-app/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-03
+- **Quick Answer:** To fix a vibe-coded app safely for production, stop prompting in circles and lock down four layers in order: enable database Row-Level Security (RLS) on every table, purge exposed API keys from frontend bundles, move pricing and permission checks from client JavaScript to server routes, and add error handling plus retry logic to webhooks. Agency cleanup runs $2,500–$20,000 for MVP stabilization, while a vetted freelance or Fiverr Pro rescue sprint typically starts at $50–$1,500.
 
 ### [Hire an Agentic AI Engineer: Full-Time Salary vs. Fractional Cost](https://stackrescue.dev/posts/hire-agentic-ai-engineer/)
 - **Topic:** `ai-agents` · **Updated:** 2026-11-30
