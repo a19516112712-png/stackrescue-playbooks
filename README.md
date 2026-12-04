@@ -6,7 +6,11 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[AI Automation ROI Calculator](https://stackrescue.dev/tools/ai-automation-roi-calculator/)** — Compare agency setup + monthly retainers against one-time scoped builds.
 - **[n8n Production Webhook Config & Curl Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/)** — Generate `N8N_WEBHOOK_URL`, `N8N_PROXY_HOPS`, Nginx/Caddy/Traefik reverse-proxy blocks, and localhost vs. HTTPS `curl` diagnostics.
 
-## Published Technical Guides & Pricing Benchmarks (9)
+## Published Technical Guides & Pricing Benchmarks (10)
+
+### [AI Agent Cost per Month in 2026: Text, RAG & Voice Stack Breakdown](https://stackrescue.dev/posts/ai-agent-cost-per-month/)
+- **Topic:** `ai-agents` · **Updated:** 2026-12-04
+- **Quick Answer:** In 2026, running a production text or RAG AI agent costs roughly $50–$450/month in direct infrastructure (LLM API tokens, orchestration hosting, and a managed vector database). Production Voice AI agents (such as Vapi + Deepgram + LLM + ElevenLabs + Twilio) average $0.09–$0.20+ per minute all-in—landing near $110/month for 1,000 call minutes, ~$1,579/month for 10,000 minutes, and $6,000+/month when enterprise SLAs and HIPAA compliance add-ons ($2,000/month) apply.
 
 ### [AI Automation Agency Cost in 2026: Real Pricing vs. Freelancers](https://stackrescue.dev/posts/ai-automation-agency-cost/)
 - **Topic:** `ai-agents` · **Updated:** 2026-11-30
