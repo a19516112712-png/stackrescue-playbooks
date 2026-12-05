@@ -6,7 +6,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[AI Automation ROI Calculator](https://stackrescue.dev/tools/ai-automation-roi-calculator/)** — Compare agency setup + monthly retainers against one-time scoped builds.
 - **[n8n Production Webhook Config & Curl Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/)** — Generate `N8N_WEBHOOK_URL`, `N8N_PROXY_HOPS`, Nginx/Caddy/Traefik reverse-proxy blocks, and localhost vs. HTTPS `curl` diagnostics.
 
-## Published Technical Guides & Pricing Benchmarks (10)
+## Published Technical Guides & Pricing Benchmarks (11)
 
 ### [AI Agent Cost per Month in 2026: Text, RAG & Voice Stack Breakdown](https://stackrescue.dev/posts/ai-agent-cost-per-month/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-04
@@ -43,6 +43,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [n8n Production Webhook Not Working? 5 Root Causes & Exact Fixes](https://stackrescue.dev/posts/n8n-production-webhook-not-working/)
 - **Topic:** `n8n-make` · **Updated:** 2026-11-30
 - **Quick Answer:** When an n8n test webhook works but the production webhook fails, the cause is almost always one of four settings: the workflow is not toggled Active (returning 404 on /webhook/), the external app is still calling /webhook-test/, Docker is missing N8N_WEBHOOK_URL and N8N_PROXY_HOPS=1 (requiring container recreation via docker compose up -d), or Nginx/Traefik is stripping Host and X-Forwarded-Proto headers.
+
+### [n8n Self-Hosted Pricing in 2026: Free CE vs. Cloud & Business Costs](https://stackrescue.dev/posts/n8n-self-hosted-pricing/)
+- **Topic:** `n8n-make` · **Updated:** 2026-12-05
+- **Quick Answer:** n8n Self-Hosted Community Edition is free under the Sustainable Use License with unlimited workflow executions—your only recurring cost is a $6–$30/month VPS (2–4 GB RAM) plus automated backups. Paid self-hosting starts at the Business plan (€667/month billed annually for 40,000 executions, SSO, Git version control, and multiple environments; startups under 20 staff and €5M funding can apply for 50% off), while managed n8n Cloud starts at €20/month (Starter, 2,500 executions) and €50/month (Pro, 10,000 executions).
 
 ### [n8n Webhook CORS Error: Fix Preflight OPTIONS & Duplicate Headers](https://stackrescue.dev/posts/n8n-webhook-cors-error/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-02
