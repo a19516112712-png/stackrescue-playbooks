@@ -6,7 +6,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[AI Automation ROI Calculator](https://stackrescue.dev/tools/ai-automation-roi-calculator/)** — Compare agency setup + monthly retainers against one-time scoped builds.
 - **[n8n Production Webhook Config & Curl Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/)** — Generate `N8N_WEBHOOK_URL`, `N8N_PROXY_HOPS`, Nginx/Caddy/Traefik reverse-proxy blocks, and localhost vs. HTTPS `curl` diagnostics.
 
-## Published Technical Guides & Pricing Benchmarks (11)
+## Published Technical Guides & Pricing Benchmarks (12)
 
 ### [AI Agent Cost per Month in 2026: Text, RAG & Voice Stack Breakdown](https://stackrescue.dev/posts/ai-agent-cost-per-month/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-04
@@ -15,6 +15,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [AI Automation Agency Cost in 2026: Real Pricing vs. Freelancers](https://stackrescue.dev/posts/ai-automation-agency-cost/)
 - **Topic:** `ai-agents` · **Updated:** 2026-11-30
 - **Quick Answer:** In 2026, hiring an AI automation agency typically costs $1,500–$5,000 for a single small-business pilot workflow, $5,000–$20,000 for multi-system CRM integrations, and $20,000–$70,000+ for custom autonomous RAG agents—plus mandatory monthly retainers of $500–$4,000/month and separate platform/LLM API bills. For clearly scoped single workflows, hiring a vetted freelancer or Fiverr Pro engineer ($150–$2,500 one-time) often eliminates ongoing retainer overhead.
+
+### [Bolt.new Error 500: 5 Proven Fixes for WebContainer, Supabase & Netlify](https://stackrescue.dev/posts/bolt-new-error-500/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-06
+- **Quick Answer:** A Bolt.new Error 500 (Internal Server Error) usually stems from one of three layers: corrupted StackBlitz WebContainer cache or bloated prompt context inside the editor, missing VITE_ or server environment variables after deploying to Netlify/Vercel (Bolt does not auto-sync secrets to external hosts), or a Supabase PostgreSQL constraint, Row-Level Security (RLS), or OAuth Redirect URL mismatch. Inspect browser DevTools plus Supabase logs first, run npm run build in the terminal, and trigger a cache-cleared redeploy. If the same 500 loop survives three prompts, scoped freelance rescues start at $50–$450.
 
 ### [Claude Code Developer for Hire: Rates, Security Risks & Vetting Guide](https://stackrescue.dev/posts/claude-code-developer-for-hire/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-11-30
