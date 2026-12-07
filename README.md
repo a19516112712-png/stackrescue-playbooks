@@ -5,6 +5,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ## Free Interactive Tools (No Login)
 - **[AI Automation ROI Calculator](https://stackrescue.dev/tools/ai-automation-roi-calculator/)** — Compare agency setup + monthly retainers against one-time scoped builds.
 - **[n8n Production Webhook Config & Curl Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/)** — Generate `N8N_WEBHOOK_URL`, `N8N_PROXY_HOPS`, Nginx/Caddy/Traefik reverse-proxy blocks, and localhost vs. HTTPS `curl` diagnostics.
+- **[Supabase RLS Policy Generator & Storage Quota Checker](https://stackrescue.dev/tools/supabase-rls-policy-generator/)** — Generate copy-paste PostgreSQL Row-Level Security policies, B-tree indexes, and Free vs. Pro storage quota math for Lovable, Bolt, and Cursor apps.
 
 ## Published Technical Guides & Pricing Benchmarks (13)
 
@@ -20,7 +21,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-06
 - **Quick Answer:** A Bolt.new Error 500 (Internal Server Error) usually stems from one of three layers: corrupted StackBlitz WebContainer cache or bloated prompt context inside the editor, missing VITE_ or server environment variables after deploying to Netlify/Vercel (Bolt does not auto-sync secrets to external hosts), or a Supabase PostgreSQL constraint, Row-Level Security (RLS), or OAuth Redirect URL mismatch. Inspect browser DevTools plus Supabase logs first, run npm run build in the terminal, and trigger a cache-cleared redeploy. If the same 500 loop survives three prompts, scoped freelance rescues start at $50–$450.
 
-### [Claude Code Developer for Hire: Rates, Security Risks & Vetting Guide](https://stackrescue.dev/posts/claude-code-developer-for-hire/)
+### [Claude Code Developer for Hire (2026): $40–$150/hr Rates & Vetting](https://stackrescue.dev/posts/claude-code-developer-for-hire/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-11-30
 - **Quick Answer:** In 2026, hiring a Claude Code developer or vibe-coding rescue engineer typically costs $40–$75/hour for mid-level bug fixes (Supabase RLS, Stripe webhooks, auth, deployment) and $80–$150+/hour for senior production security audits and full-stack refactors. Entry-level prompt hobbyists ($15–$35/hr) should be avoided for customer-facing apps due to frequent Broken Object-Level Authorization (BOLA) and exposed API secret vulnerabilities.
 
@@ -36,7 +37,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **Topic:** `ai-agents` · **Updated:** 2026-11-30
 - **Quick Answer:** In 2026, hiring freelance AI agent developers costs $30–$65/hour for basic no-code automations, $65–$120/hour for mid-level RAG and API agents, and $120–$200/hour for senior stateful multi-agent engineers. Fixed-scope builds run $500–$2,500 for a single lead-capture or FAQ agent and $3,000–$15,000 for multi-channel CRM integrations—making a vetted Fiverr Pro specialist far cheaper than locking into a $20,000+ agency contract.
 
-### [Hire an n8n Expert in 2026: Hourly Rates, Project Costs & Checklist](https://stackrescue.dev/posts/hire-n8n-expert/)
+### [Hire an n8n Expert or Freelancer (2026): $25–$125/hr & Fixed Costs](https://stackrescue.dev/posts/hire-n8n-expert/)
 - **Topic:** `n8n-make` · **Updated:** 2026-11-30
 - **Quick Answer:** In 2026, hiring an n8n expert costs $25–$45/hour for junior node wiring, $40–$100/hour for mid-level API and error-handling specialists, and $125–$250+/hour for senior self-hosted Docker and AI/RAG architects. Fixed project pricing averages $300–$1,000 for a single workflow and $1,500–$3,500 for multi-step integrated systems—compared to $1,200–$5,000/month for agency retainers.
 
