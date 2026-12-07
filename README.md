@@ -6,7 +6,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[AI Automation ROI Calculator](https://stackrescue.dev/tools/ai-automation-roi-calculator/)** — Compare agency setup + monthly retainers against one-time scoped builds.
 - **[n8n Production Webhook Config & Curl Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/)** — Generate `N8N_WEBHOOK_URL`, `N8N_PROXY_HOPS`, Nginx/Caddy/Traefik reverse-proxy blocks, and localhost vs. HTTPS `curl` diagnostics.
 
-## Published Technical Guides & Pricing Benchmarks (12)
+## Published Technical Guides & Pricing Benchmarks (13)
 
 ### [AI Agent Cost per Month in 2026: Text, RAG & Voice Stack Breakdown](https://stackrescue.dev/posts/ai-agent-cost-per-month/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-04
@@ -43,6 +43,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Lovable Supabase Pricing in 2026: Real Monthly Cost to Launch & Scale](https://stackrescue.dev/posts/lovable-supabase-pricing/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-01
 - **Quick Answer:** Running a Lovable + Supabase app costs $0/month on free tiers (capped at 30 Lovable build credits/month and Supabase auto-pausing after 7 days of inactivity) and starts at $50/month for a minimum production setup ($25/month Lovable Pro 100 credits + $25/month Supabase Pro with 8 GB Postgres, 250 GB egress, and a $10 compute credit covering one Micro instance). The biggest hidden expense is burning $100–$480/month on extra Lovable credits debugging auth, RLS, or Stripe bugs instead of exporting to GitHub.
+
+### [Make.com Webhook Not Working? Fix 410, 400 Queue & Timeout Errors](https://stackrescue.dev/posts/make-com-webhook-not-working/)
+- **Topic:** `n8n-make` · **Updated:** 2026-12-07
+- **Quick Answer:** When a Make.com webhook stops working, check five official platform limits first: confirm the scenario toggle is ON (webhooks disconnected for more than 5 days deactivate permanently with HTTP 410 Gone), inspect the webhook queue for HTTP 400 Queue is full errors caused by auto-disabled scenarios or burst traffic above ~300 requests per 10 seconds, keep incoming payloads under Make's hard 5 MB limit, return a Webhook Response within 40 seconds, and click Re-determine data structure whenever new JSON fields fail to map. Scoped freelance Make.com webhook fixes typically start around $140.
 
 ### [n8n Production Webhook Not Working? 5 Root Causes & Exact Fixes](https://stackrescue.dev/posts/n8n-production-webhook-not-working/)
 - **Topic:** `n8n-make` · **Updated:** 2026-11-30
