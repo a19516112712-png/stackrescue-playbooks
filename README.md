@@ -7,7 +7,11 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[n8n Production Webhook Config & Curl Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/)** — Generate `N8N_WEBHOOK_URL`, `N8N_PROXY_HOPS`, Nginx/Caddy/Traefik reverse-proxy blocks, and localhost vs. HTTPS `curl` diagnostics.
 - **[Supabase RLS Policy Generator & Storage Quota Checker](https://stackrescue.dev/tools/supabase-rls-policy-generator/)** — Generate copy-paste PostgreSQL Row-Level Security policies, B-tree indexes, and Free vs. Pro storage quota math for Lovable, Bolt, and Cursor apps.
 
-## Published Technical Guides & Pricing Benchmarks (13)
+## Published Technical Guides & Pricing Benchmarks (14)
+
+### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
+- **Topic:** `ai-agents` · **Updated:** 2026-12-08
+- **Quick Answer:** In 2026, a realistic AI agent automation rate in production ranges from 35% to 75% autonomous resolution (with mature setups averaging around 66%, versus early unoptimized builds stalling at 40%–60%). On pricing, SaaS platforms charge outcome-based rates of $0.99 per resolution (Intercom Fin), $1.50–$2.00 per resolution (Zendesk AI Agents), or $2.00 per conversation/resolution (Salesforce Agentforce)—compared to $6–$12+ for human tier-1 tickets. Once volume exceeds 1,500–3,000 resolutions per month, a custom fixed-scope AI agent ($150–$1,800+ build) paying raw API token costs usually beats per-resolution SaaS taxes.
 
 ### [AI Agent Cost per Month in 2026: Text, RAG & Voice Stack Breakdown](https://stackrescue.dev/posts/ai-agent-cost-per-month/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-04
