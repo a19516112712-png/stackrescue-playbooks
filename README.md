@@ -3,6 +3,7 @@
 Curated open troubleshooting checklists, 2026 market pricing benchmarks, and free browser tools maintained by **[StackRescue](https://stackrescue.dev)**.
 
 ## Free Interactive Tools (No Login)
+- **[Vetted Specialist Comparison Directory (AI Agents, n8n, Make & Vibe-Coding)](https://stackrescue.dev/hire/)** — Compare vetted Fiverr Pro and fixed-scope specialists side-by-side with copy-paste scoping briefs.
 - **[AI Automation ROI Calculator](https://stackrescue.dev/tools/ai-automation-roi-calculator/)** — Compare agency setup + monthly retainers against one-time scoped builds.
 - **[n8n Production Webhook Config & Curl Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/)** — Generate `N8N_WEBHOOK_URL`, `N8N_PROXY_HOPS`, Nginx/Caddy/Traefik reverse-proxy blocks, and localhost vs. HTTPS `curl` diagnostics.
 - **[Supabase RLS Policy Generator & Storage Quota Checker](https://stackrescue.dev/tools/supabase-rls-policy-generator/)** — Generate copy-paste PostgreSQL Row-Level Security policies, B-tree indexes, and Free vs. Pro storage quota math for Lovable, Bolt, and Cursor apps.
