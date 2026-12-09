@@ -7,7 +7,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[n8n Production Webhook Config & Curl Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/)** — Generate `N8N_WEBHOOK_URL`, `N8N_PROXY_HOPS`, Nginx/Caddy/Traefik reverse-proxy blocks, and localhost vs. HTTPS `curl` diagnostics.
 - **[Supabase RLS Policy Generator & Storage Quota Checker](https://stackrescue.dev/tools/supabase-rls-policy-generator/)** — Generate copy-paste PostgreSQL Row-Level Security policies, B-tree indexes, and Free vs. Pro storage quota math for Lovable, Bolt, and Cursor apps.
 
-## Published Technical Guides & Pricing Benchmarks (14)
+## Published Technical Guides & Pricing Benchmarks (15)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -48,6 +48,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Lovable Supabase Pricing in 2026: Real Monthly Cost to Launch & Scale](https://stackrescue.dev/posts/lovable-supabase-pricing/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-01
 - **Quick Answer:** Running a Lovable + Supabase app costs $0/month on free tiers (capped at 30 Lovable build credits/month and Supabase auto-pausing after 7 days of inactivity) and starts at $50/month for a minimum production setup ($25/month Lovable Pro 100 credits + $25/month Supabase Pro with 8 GB Postgres, 250 GB egress, and a $10 compute credit covering one Micro instance). The biggest hidden expense is burning $100–$480/month on extra Lovable credits debugging auth, RLS, or Stripe bugs instead of exporting to GitHub.
+
+### [Lovable Supabase Storage Quota Exceeded? Fix 500 MB DB & 1 GB Limits](https://stackrescue.dev/posts/lovable-supabase-storage-quota/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-09
+- **Quick Answer:** A Lovable Supabase storage quota error comes from two separate limits: PostgreSQL database size (500 MB on Free, which locks writes into read-only mode when crossed) and Storage Buckets (1 GB total file storage and 50 MB max per single upload on Free). Deleting rows alone will not free Postgres disk space until you run VACUUM FULL on bloated tables, and you must never delete files via raw SQL on storage.objects—use the Supabase Storage API instead. Upgrading to Supabase Pro ($25/month) raises limits to 8 GB Postgres and 100 GB file storage; scoped cleanup fixes typically run $50–$450.
 
 ### [Make.com Webhook Not Working? Fix 410, 400 Queue & Timeout Errors](https://stackrescue.dev/posts/make-com-webhook-not-working/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-07
