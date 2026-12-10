@@ -8,7 +8,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[n8n Production Webhook Config & Curl Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/)** — Generate `N8N_WEBHOOK_URL`, `N8N_PROXY_HOPS`, Nginx/Caddy/Traefik reverse-proxy blocks, and localhost vs. HTTPS `curl` diagnostics.
 - **[Supabase RLS Policy Generator & Storage Quota Checker](https://stackrescue.dev/tools/supabase-rls-policy-generator/)** — Generate copy-paste PostgreSQL Row-Level Security policies, B-tree indexes, and Free vs. Pro storage quota math for Lovable, Bolt, and Cursor apps.
 
-## Published Technical Guides & Pricing Benchmarks (15)
+## Published Technical Guides & Pricing Benchmarks (16)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -21,6 +21,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [AI Automation Agency Cost in 2026: Real Pricing vs. Freelancers](https://stackrescue.dev/posts/ai-automation-agency-cost/)
 - **Topic:** `ai-agents` · **Updated:** 2026-11-30
 - **Quick Answer:** In 2026, hiring an AI automation agency typically costs $1,500–$5,000 for a single small-business pilot workflow, $5,000–$20,000 for multi-system CRM integrations, and $20,000–$70,000+ for custom autonomous RAG agents—plus mandatory monthly retainers of $500–$4,000/month and separate platform/LLM API bills. For clearly scoped single workflows, hiring a vetted freelancer or Fiverr Pro engineer ($150–$2,500 one-time) often eliminates ongoing retainer overhead.
+
+### [AI Automation Agency Success Rate (2026): Real Pilot-to-Production Data](https://stackrescue.dev/posts/ai-automation-agency-success-rate/)
+- **Topic:** `ai-agents` · **Updated:** 2026-12-10
+- **Quick Answer:** Across 2025–2026 independent research, the real AI automation project success rate sits far below agency pitch decks: RAND reports only ~19.7% of AI projects deliver their intended business value (~80.3% fail or underdeliver), S&P Global found enterprises scrap ~46% of proofs-of-concept before deployment, Gartner estimates only 48%–50% reach full production, and MIT research highlights that up to 95% of generative AI pilots fail to produce measurable P&L impact. Most failures stem from dirty data, PoC-to-production gaps, and multi-agent scope creep—not weak models. Scoping one bounded $150–$1,800 fixed milestone beats $10k+ agency retainers.
 
 ### [Bolt.new Error 500: 5 Proven Fixes for WebContainer, Supabase & Netlify](https://stackrescue.dev/posts/bolt-new-error-500/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-06
