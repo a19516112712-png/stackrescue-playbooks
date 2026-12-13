@@ -7,6 +7,9 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[AI Automation ROI Calculator](https://stackrescue.dev/tools/ai-automation-roi-calculator/)** — Compare agency setup + monthly retainers against one-time scoped builds.
 - **[n8n Production Webhook Config & Curl Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/)** — Generate `N8N_WEBHOOK_URL`, `N8N_PROXY_HOPS`, Nginx/Caddy/Traefik reverse-proxy blocks, and localhost vs. HTTPS `curl` diagnostics.
 - **[Supabase RLS Policy Generator & Storage Quota Checker](https://stackrescue.dev/tools/supabase-rls-policy-generator/)** — Generate copy-paste PostgreSQL Row-Level Security policies, B-tree indexes, and Free vs. Pro storage quota math for Lovable, Bolt, and Cursor apps.
+- **[Make.com vs. Zapier vs. n8n Cost Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/)** — Calculate monthly platform bills and migration payback months for multi-step workflows.
+- **[AI Agent Token Cost Calculator](https://stackrescue.dev/tools/ai-agent-token-cost-calculator/)** — Compare raw GPT-4o/Claude/Gemini token costs against Intercom Fin ($0.99), Zendesk ($1.50), and Agentforce ($2.00).
+- **[n8n Docker Compose & Redis Queue Generator](https://stackrescue.dev/tools/n8n-docker-compose-generator/)** — Generate production `docker-compose.yml` and `.env` setups with PostgreSQL, Redis workers, and auto-pruning.
 
 ## Published Technical Guides & Pricing Benchmarks (18)
 
