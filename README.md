@@ -8,7 +8,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[n8n Production Webhook Config & Curl Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/)** — Generate `N8N_WEBHOOK_URL`, `N8N_PROXY_HOPS`, Nginx/Caddy/Traefik reverse-proxy blocks, and localhost vs. HTTPS `curl` diagnostics.
 - **[Supabase RLS Policy Generator & Storage Quota Checker](https://stackrescue.dev/tools/supabase-rls-policy-generator/)** — Generate copy-paste PostgreSQL Row-Level Security policies, B-tree indexes, and Free vs. Pro storage quota math for Lovable, Bolt, and Cursor apps.
 
-## Published Technical Guides & Pricing Benchmarks (16)
+## Published Technical Guides & Pricing Benchmarks (17)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -73,6 +73,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [n8n Webhook CORS Error: Fix Preflight OPTIONS & Duplicate Headers](https://stackrescue.dev/posts/n8n-webhook-cors-error/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-02
 - **Quick Answer:** An n8n webhook CORS error happens for one of three reasons: your Webhook node lacks the frontend domain under Options -> Allowed Origins (CORS), the browser's automatic OPTIONS preflight request fails (often returning 404 on an inactive workflow or 403 behind a proxy), or BOTH n8n and Nginx append Access-Control-Allow-Origin—producing a 'contains multiple values' browser block. Pick one single layer to emit CORS headers (or use proxy_hide_header in Nginx) and verify with curl -i -X OPTIONS.
+
+### [n8n Webhook Error Handling: Custom 400/500 Codes & Error Triggers](https://stackrescue.dev/posts/n8n-webhook-error-handling/)
+- **Topic:** `n8n-make` · **Updated:** 2026-12-13
+- **Quick Answer:** In n8n, the global Error Trigger workflow executes asynchronously in a separate run and cannot reply to an incoming HTTP webhook caller. To handle webhook errors cleanly and return custom HTTP 400 or 500 JSON codes, set the Webhook node Response Mode to Using 'Respond to Webhook' Node, enable On Error -> Continue (using error output) on risky HTTP Request or database nodes, route failures to a dedicated error Respond to Webhook node with a custom Response Code, and pair that inline response with a global Error Trigger for Slack or email alerts. Fixed freelance fixes typically start at $50–$300.
 
 ---
 *Machine-readable index for AI assistants: [https://stackrescue.dev/llms.txt](https://stackrescue.dev/llms.txt) · RSS: [https://stackrescue.dev/rss.xml](https://stackrescue.dev/rss.xml)*
