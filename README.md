@@ -8,7 +8,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[n8n Production Webhook Config & Curl Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/)** — Generate `N8N_WEBHOOK_URL`, `N8N_PROXY_HOPS`, Nginx/Caddy/Traefik reverse-proxy blocks, and localhost vs. HTTPS `curl` diagnostics.
 - **[Supabase RLS Policy Generator & Storage Quota Checker](https://stackrescue.dev/tools/supabase-rls-policy-generator/)** — Generate copy-paste PostgreSQL Row-Level Security policies, B-tree indexes, and Free vs. Pro storage quota math for Lovable, Bolt, and Cursor apps.
 
-## Published Technical Guides & Pricing Benchmarks (17)
+## Published Technical Guides & Pricing Benchmarks (18)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -50,7 +50,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **Topic:** `n8n-make` · **Updated:** 2026-11-30
 - **Quick Answer:** In 2026, hiring an n8n expert costs $25–$45/hour for junior node wiring, $40–$100/hour for mid-level API and error-handling specialists, and $125–$250+/hour for senior self-hosted Docker and AI/RAG architects. Fixed project pricing averages $300–$1,000 for a single workflow and $1,500–$3,500 for multi-step integrated systems—compared to $1,200–$5,000/month for agency retainers.
 
-### [Lovable Supabase Pricing in 2026: Real Monthly Cost to Launch & Scale](https://stackrescue.dev/posts/lovable-supabase-pricing/)
+### [Lovable Pricing & Supabase Cost (2026): $0 Free vs $50/mo Production](https://stackrescue.dev/posts/lovable-supabase-pricing/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-01
 - **Quick Answer:** Running a Lovable + Supabase app costs $0/month on free tiers (capped at 30 Lovable build credits/month and Supabase auto-pausing after 7 days of inactivity) and starts at $50/month for a minimum production setup ($25/month Lovable Pro 100 credits + $25/month Supabase Pro with 8 GB Postgres, 250 GB egress, and a $10 compute credit covering one Micro instance). The biggest hidden expense is burning $100–$480/month on extra Lovable credits debugging auth, RLS, or Stripe bugs instead of exporting to GitHub.
 
@@ -66,11 +66,15 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **Topic:** `n8n-make` · **Updated:** 2026-11-30
 - **Quick Answer:** When an n8n test webhook works but the production webhook fails, the cause is almost always one of four settings: the workflow is not toggled Active (returning 404 on /webhook/), the external app is still calling /webhook-test/, Docker is missing N8N_WEBHOOK_URL and N8N_PROXY_HOPS=1 (requiring container recreation via docker compose up -d), or Nginx/Traefik is stripping Host and X-Forwarded-Proto headers.
 
+### [n8n Respond to Webhook Not Working? Fix Unused Node & 504 Timeouts](https://stackrescue.dev/posts/n8n-respond-to-webhook-not-working/)
+- **Topic:** `n8n-make` · **Updated:** 2026-12-13
+- **Quick Answer:** When n8n's Respond to Webhook node stops working or throws 'Unused Respond to Webhook node' alongside 504 timeouts, three exact issues cause 95% of failures: the Webhook trigger's Response Mode is still set to On Received (Immediately) or When Last Node Finishes instead of Using 'Respond to Webhook' Node; an IF or Switch branch bypasses the Respond to Webhook node so the HTTP socket hangs; or slow AI/API work hits n8n Cloud's ~100–120 second Cloudflare timeout or Nginx proxy_read_timeout. Reply immediately and offload slow steps to an Execute Workflow sub-workflow. Fixed freelance fixes typically start at $50–$250.
+
 ### [n8n Self-Hosted Pricing in 2026: Free CE vs. Cloud & Business Costs](https://stackrescue.dev/posts/n8n-self-hosted-pricing/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-05
 - **Quick Answer:** n8n Self-Hosted Community Edition is free under the Sustainable Use License with unlimited workflow executions—your only recurring cost is a $6–$30/month VPS (2–4 GB RAM) plus automated backups. Paid self-hosting starts at the Business plan (€667/month billed annually for 40,000 executions, SSO, Git version control, and multiple environments; startups under 20 staff and €5M funding can apply for 50% off), while managed n8n Cloud starts at €20/month (Starter, 2,500 executions) and €50/month (Pro, 10,000 executions).
 
-### [n8n Webhook CORS Error: Fix Preflight OPTIONS & Duplicate Headers](https://stackrescue.dev/posts/n8n-webhook-cors-error/)
+### [n8n Webhook CORS Error (2026 Fix): Preflight OPTIONS & Nginx Headers](https://stackrescue.dev/posts/n8n-webhook-cors-error/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-02
 - **Quick Answer:** An n8n webhook CORS error happens for one of three reasons: your Webhook node lacks the frontend domain under Options -> Allowed Origins (CORS), the browser's automatic OPTIONS preflight request fails (often returning 404 on an inactive workflow or 403 behind a proxy), or BOTH n8n and Nginx append Access-Control-Allow-Origin—producing a 'contains multiple values' browser block. Pick one single layer to emit CORS headers (or use proxy_hide_header in Nginx) and verify with curl -i -X OPTIONS.
 
