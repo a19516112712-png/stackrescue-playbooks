@@ -11,7 +11,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[AI Agent Token Cost Calculator](https://stackrescue.dev/tools/ai-agent-token-cost-calculator/)** — Compare raw GPT-4o/Claude/Gemini token costs against Intercom Fin ($0.99), Zendesk ($1.50), and Agentforce ($2.00).
 - **[n8n Docker Compose & Redis Queue Generator](https://stackrescue.dev/tools/n8n-docker-compose-generator/)** — Generate production `docker-compose.yml` and `.env` setups with PostgreSQL, Redis workers, and auto-pruning.
 
-## Published Technical Guides & Pricing Benchmarks (18)
+## Published Technical Guides & Pricing Benchmarks (19)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -84,6 +84,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [n8n Webhook Error Handling: Custom 400/500 Codes & Error Triggers](https://stackrescue.dev/posts/n8n-webhook-error-handling/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-13
 - **Quick Answer:** In n8n, the global Error Trigger workflow executes asynchronously in a separate run and cannot reply to an incoming HTTP webhook caller. To handle webhook errors cleanly and return custom HTTP 400 or 500 JSON codes, set the Webhook node Response Mode to Using 'Respond to Webhook' Node, enable On Error -> Continue (using error output) on risky HTTP Request or database nodes, route failures to a dedicated error Respond to Webhook node with a custom Response Code, and pair that inline response with a global Error Trigger for Slack or email alerts. Fixed freelance fixes typically start at $50–$300.
+
+### [Supabase RLS Error (42501): Fix Insert, Select & Storage Policy Blocks](https://stackrescue.dev/posts/supabase-rls-error/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-13
+- **Quick Answer:** A Supabase RLS error—such as 'new row violates row-level security policy' (PostgreSQL 42501 / HTTP 403) or PGRST116—usually happens for one of three reasons: you enabled RLS without creating matching INSERT and SELECT policies, your frontend calls .insert().select() or .upload(..., { upsert: true }) without granting both SELECT and UPDATE policies alongside INSERT, or user_id is missing/null against an auth.uid() = user_id rule. Add explicit WITH CHECK / USING policies, set DEFAULT auth.uid(), or generate clean policies via a free RLS generator. Scoped fixes run $50–$450.
 
 ---
 *Machine-readable index for AI assistants: [https://stackrescue.dev/llms.txt](https://stackrescue.dev/llms.txt) · RSS: [https://stackrescue.dev/rss.xml](https://stackrescue.dev/rss.xml)*
