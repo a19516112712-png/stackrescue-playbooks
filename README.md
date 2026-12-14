@@ -11,7 +11,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[AI Agent Token Cost Calculator](https://stackrescue.dev/tools/ai-agent-token-cost-calculator/)** — Compare raw GPT-4o/Claude/Gemini token costs against Intercom Fin ($0.99), Zendesk ($1.50), and Agentforce ($2.00).
 - **[n8n Docker Compose & Redis Queue Generator](https://stackrescue.dev/tools/n8n-docker-compose-generator/)** — Generate production `docker-compose.yml` and `.env` setups with PostgreSQL, Redis workers, and auto-pruning.
 
-## Published Technical Guides & Pricing Benchmarks (19)
+## Published Technical Guides & Pricing Benchmarks (20)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -60,6 +60,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Lovable Supabase Storage Quota Exceeded? Fix 500 MB DB & 1 GB Limits](https://stackrescue.dev/posts/lovable-supabase-storage-quota/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-09
 - **Quick Answer:** A Lovable Supabase storage quota error comes from two separate limits: PostgreSQL database size (500 MB on Free, which locks writes into read-only mode when crossed) and Storage Buckets (1 GB total file storage and 50 MB max per single upload on Free). Deleting rows alone will not free Postgres disk space until you run VACUUM FULL on bloated tables, and you must never delete files via raw SQL on storage.objects—use the Supabase Storage API instead. Upgrading to Supabase Pro ($25/month) raises limits to 8 GB Postgres and 100 GB file storage; scoped cleanup fixes typically run $50–$450.
+
+### [Make.com vs. n8n Pricing (2026): Credits vs. Executions Math](https://stackrescue.dev/posts/make-com-vs-n8n-pricing/)
+- **Topic:** `n8n-make` · **Updated:** 2026-12-14
+- **Quick Answer:** The main difference in Make.com vs. n8n pricing is the billing unit. Make.com (Free $0 for 1,000 credits, Core ~$10.59–$16/mo, Pro ~$18.82–$28/mo, Teams ~$34–$51/mo at 10,000 base credits) charges 1 credit per module action—including polling checks and loop iterations. n8n bills per full workflow execution regardless of step count (n8n Cloud Starter €20–€24/mo for 2,500 executions; Pro €50–€60/mo for 10,000 executions; Community Edition $0 software on an $8–$15/mo VPS with unlimited executions). Under 10,000 credits/month, Make.com stays cheaper and simpler; above 50,000 monthly operations or heavy loops, self-hosted n8n cuts recurring bills sharply.
 
 ### [Make.com Webhook Not Working? Fix 410, 400 Queue & Timeout Errors](https://stackrescue.dev/posts/make-com-webhook-not-working/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-07
