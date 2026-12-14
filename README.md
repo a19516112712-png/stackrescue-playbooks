@@ -15,7 +15,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 
 - **[Vibe-Coded Production Launch Checklist](templates/vibe-coding-launch-checklist.md)** · **[Supabase RLS SQL Starter](templates/supabase-rls-owner-policies.sql)** · **[n8n Redis Queue Docker Compose](templates/n8n-redis-queue-docker-compose.yml)**
 
-## Published Technical Guides & Pricing Benchmarks (25)
+## Published Technical Guides & Pricing Benchmarks (26)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -72,6 +72,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Hire a Replit Developer (2026): Deploy Rescue Rates & Vetting](https://stackrescue.dev/posts/hire-replit-developer/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-14
 - **Quick Answer:** In 2026, hiring a Replit developer to fix Replit Agent bugs, stabilize PostgreSQL/Object Storage, or graduate an app to production hosting costs $35–$75/hour ($50–$450 fixed packages for targeted deployment, auth, or webhook fixes) and $80–$150+/hour ($450–$1,500+ Fiverr Pro sprints) for full-stack security audits and clean GitHub/Vercel or Cloudflare migrations. Never hand over a live production database without Git version control, separate staging secrets, and server-side Stripe validation.
+
+### [Lovable Login Not Working? Fix Supabase & Google OAuth Loops (2026)](https://stackrescue.dev/posts/lovable-login-not-working/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-14
+- **Quick Answer:** When Lovable login is not working—especially after publishing to a custom domain or preview link—the culprit is almost always Supabase's default Site URL (http://localhost:3000) or missing wildcard entries under Authentication -> URL Configuration -> Redirect URLs. For Google OAuth, Google Cloud Console's Authorized redirect URIs must hold your exact Supabase callback URL (https://<project-ref>.supabase.co/auth/v1/callback), not your frontend domain, and client signInWithOAuth calls should compute redirectTo dynamically via window.location.origin.
 
 ### [Lovable Pricing & Supabase Cost (2026): $0 Free vs $50/mo Production](https://stackrescue.dev/posts/lovable-supabase-pricing/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-01
