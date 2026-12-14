@@ -13,7 +13,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[Lovable & Bolt Production Security & Readiness Checker](https://stackrescue.dev/tools/vibe-coded-production-readiness-checker/)** — Score 10 critical Supabase RLS, SMTP, cascade, and Stripe launch gates and generate a rescue brief.
 - **[AI Voice Agent Monthly & Per-Minute Cost Calculator](https://stackrescue.dev/tools/ai-voice-agent-cost-calculator/)** — Compare real all-in 2026 voice bills across Vapi, Retell AI, ElevenLabs, and OpenAI Realtime + Twilio.
 
-## Published Technical Guides & Pricing Benchmarks (22)
+## Published Technical Guides & Pricing Benchmarks (25)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -55,9 +55,21 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **Topic:** `ai-agents` · **Updated:** 2026-11-30
 - **Quick Answer:** In 2026, hiring freelance AI agent developers costs $30–$65/hour for basic no-code automations, $65–$120/hour for mid-level RAG and API agents, and $120–$200/hour for senior stateful multi-agent engineers. Fixed-scope builds run $500–$2,500 for a single lead-capture or FAQ agent and $3,000–$15,000 for multi-channel CRM integrations—making a vetted Fiverr Pro specialist far cheaper than locking into a $20,000+ agency contract.
 
+### [Hire Cursor Developers (2026): Hourly Rates & Code Rescue Checklist](https://stackrescue.dev/posts/hire-cursor-developers/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-14
+- **Quick Answer:** In 2026, hiring a Cursor developer to debug, refactor, and deploy an AI-assisted codebase costs $35–$75/hour globally ($50–$450 fixed packages for isolated Next.js, TypeScript, Stripe, or Supabase RLS fixes) and $80–$150+/hour ($450–$4,500 Fiverr Pro tiers) for production security hardening and scalable architecture. Always vet candidates via a live GitHub pull-request walkthrough rather than an algorithm test, and confirm they leave strict .cursorrules and test checks in place.
+
+### [Hire Lovable AI Developers (2026): $50–$1,500 Rescue & Pro Rates](https://stackrescue.dev/posts/hire-lovable-ai-developers/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-14
+- **Quick Answer:** In 2026, hiring a Lovable AI developer or Supabase rescue specialist typically costs $35–$75/hour globally ($50–$450 fixed packages for isolated RLS, Stripe webhook, and auth 500 fixes) or $80–$150+/hour ($450–$1,500+ Fiverr Pro milestones) for full-stack security hardening and custom Edge Functions. Avoid generalist agencies quoting $3,500–$10,000+ rebuilds when your UI already works: sync your Lovable project to GitHub first and start with a scoped Milestone 1 rescue sprint.
+
 ### [Hire an n8n Expert or Freelancer (2026): $25–$125/hr & Fixed Costs](https://stackrescue.dev/posts/hire-n8n-expert/)
 - **Topic:** `n8n-make` · **Updated:** 2026-11-30
 - **Quick Answer:** In 2026, hiring an n8n expert costs $25–$45/hour for junior node wiring, $40–$100/hour for mid-level API and error-handling specialists, and $125–$250+/hour for senior self-hosted Docker and AI/RAG architects. Fixed project pricing averages $300–$1,000 for a single workflow and $1,500–$3,500 for multi-step integrated systems—compared to $1,200–$5,000/month for agency retainers.
+
+### [Hire a Replit Developer (2026): Deploy Rescue Rates & Vetting](https://stackrescue.dev/posts/hire-replit-developer/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-14
+- **Quick Answer:** In 2026, hiring a Replit developer to fix Replit Agent bugs, stabilize PostgreSQL/Object Storage, or graduate an app to production hosting costs $35–$75/hour ($50–$450 fixed packages for targeted deployment, auth, or webhook fixes) and $80–$150+/hour ($450–$1,500+ Fiverr Pro sprints) for full-stack security audits and clean GitHub/Vercel or Cloudflare migrations. Never hand over a live production database without Git version control, separate staging secrets, and server-side Stripe validation.
 
 ### [Lovable Pricing & Supabase Cost (2026): $0 Free vs $50/mo Production](https://stackrescue.dev/posts/lovable-supabase-pricing/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-01
