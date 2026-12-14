@@ -13,6 +13,8 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[Lovable & Bolt Production Security & Readiness Checker](https://stackrescue.dev/tools/vibe-coded-production-readiness-checker/)** — Score 10 critical Supabase RLS, SMTP, cascade, and Stripe launch gates and generate a rescue brief.
 - **[AI Voice Agent Monthly & Per-Minute Cost Calculator](https://stackrescue.dev/tools/ai-voice-agent-cost-calculator/)** — Compare real all-in 2026 voice bills across Vapi, Retell AI, ElevenLabs, and OpenAI Realtime + Twilio.
 
+- **[Vibe-Coded Production Launch Checklist](templates/vibe-coding-launch-checklist.md)** · **[Supabase RLS SQL Starter](templates/supabase-rls-owner-policies.sql)** · **[n8n Redis Queue Docker Compose](templates/n8n-redis-queue-docker-compose.yml)**
+
 ## Published Technical Guides & Pricing Benchmarks (25)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
