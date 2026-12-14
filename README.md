@@ -13,7 +13,20 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[Lovable & Bolt Production Security & Readiness Checker](https://stackrescue.dev/tools/vibe-coded-production-readiness-checker/)** — Score 10 critical Supabase RLS, SMTP, cascade, and Stripe launch gates and generate a rescue brief.
 - **[AI Voice Agent Monthly & Per-Minute Cost Calculator](https://stackrescue.dev/tools/ai-voice-agent-cost-calculator/)** — Compare real all-in 2026 voice bills across Vapi, Retell AI, ElevenLabs, and OpenAI Realtime + Twilio.
 
-- **[Vibe-Coded Production Launch Checklist](templates/vibe-coding-launch-checklist.md)** · **[Supabase RLS SQL Starter](templates/supabase-rls-owner-policies.sql)** · **[n8n Redis Queue Docker Compose](templates/n8n-redis-queue-docker-compose.yml)**
+## Open-Source Production Templates (10 Ready-to-Use Files)
+
+| Template File | What It Solves | Matching Free Browser Tool / Guide |
+| --- | --- | --- |
+| [`templates/supabase-rls-owner-policies.sql`](templates/supabase-rls-owner-policies.sql) | Owner RLS, `42P17` recursion fix & `ON DELETE CASCADE` | [Supabase RLS Generator](https://stackrescue.dev/tools/supabase-rls-policy-generator/) |
+| [`templates/supabase-storage-bucket-rls.sql`](templates/supabase-storage-bucket-rls.sql) | Bucket `upsert: true` RLS & 500 MB Postgres bloat check | [Storage Quota Guide](https://stackrescue.dev/posts/lovable-supabase-storage-quota/) |
+| [`templates/lovable-supabase-oauth-setup.md`](templates/lovable-supabase-oauth-setup.md) | Fix `localhost:3000` redirects & Google OAuth mismatch | [Lovable Login Fix Guide](https://stackrescue.dev/posts/lovable-login-not-working/) |
+| [`templates/claude-code-cursor-guardrails.md`](templates/claude-code-cursor-guardrails.md) | Drop-in `CLAUDE.md` / `.cursorrules` security guardrails | [10-Point Launch Grader](https://stackrescue.dev/tools/vibe-coded-production-readiness-checker/) |
+| [`templates/vibe-coding-launch-checklist.md`](templates/vibe-coding-launch-checklist.md) | Pre-launch security & billing gates for AI MVPs | [Vetted Rescue Directory](https://stackrescue.dev/hire/) |
+| [`templates/n8n-redis-queue-docker-compose.yml`](templates/n8n-redis-queue-docker-compose.yml) | Self-hosted Postgres + Redis queue workers + auto-prune | [Docker Compose Generator](https://stackrescue.dev/tools/n8n-docker-compose-generator/) |
+| [`templates/n8n-nginx-cors-preflight.conf`](templates/n8n-nginx-cors-preflight.conf) | Deduplicate Nginx CORS headers & HTTP 204 preflight | [n8n CORS Fix Guide](https://stackrescue.dev/posts/n8n-webhook-cors-error/) |
+| [`templates/n8n-error-trigger-slack-alert.json`](templates/n8n-error-trigger-slack-alert.json) | Importable global Error Trigger -> Slack alert workflow | [Webhook Error Handling](https://stackrescue.dev/posts/n8n-webhook-error-handling/) |
+| [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
+| [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
 ## Published Technical Guides & Pricing Benchmarks (26)
 
