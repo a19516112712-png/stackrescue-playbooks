@@ -10,8 +10,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **[Make.com vs. Zapier vs. n8n Cost Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/)** — Calculate monthly platform bills and migration payback months for multi-step workflows.
 - **[AI Agent Token Cost Calculator](https://stackrescue.dev/tools/ai-agent-token-cost-calculator/)** — Compare raw GPT-4o/Claude/Gemini token costs against Intercom Fin ($0.99), Zendesk ($1.50), and Agentforce ($2.00).
 - **[n8n Docker Compose & Redis Queue Generator](https://stackrescue.dev/tools/n8n-docker-compose-generator/)** — Generate production `docker-compose.yml` and `.env` setups with PostgreSQL, Redis workers, and auto-pruning.
+- **[Lovable & Bolt Production Security & Readiness Checker](https://stackrescue.dev/tools/vibe-coded-production-readiness-checker/)** — Score 10 critical Supabase RLS, SMTP, cascade, and Stripe launch gates and generate a rescue brief.
+- **[AI Voice Agent Monthly & Per-Minute Cost Calculator](https://stackrescue.dev/tools/ai-voice-agent-cost-calculator/)** — Compare real all-in 2026 voice bills across Vapi, Retell AI, ElevenLabs, and OpenAI Realtime + Twilio.
 
-## Published Technical Guides & Pricing Benchmarks (20)
+## Published Technical Guides & Pricing Benchmarks (22)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -28,6 +30,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [AI Automation Agency Success Rate (2026): Real Pilot-to-Production Data](https://stackrescue.dev/posts/ai-automation-agency-success-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-10
 - **Quick Answer:** Across 2025–2026 independent research, the real AI automation project success rate sits far below agency pitch decks: RAND reports only ~19.7% of AI projects deliver their intended business value (~80.3% fail or underdeliver), S&P Global found enterprises scrap ~46% of proofs-of-concept before deployment, Gartner estimates only 48%–50% reach full production, and MIT research highlights that up to 95% of generative AI pilots fail to produce measurable P&L impact. Most failures stem from dirty data, PoC-to-production gaps, and multi-agent scope creep—not weak models. Scoping one bounded $150–$1,800 fixed milestone beats $10k+ agency retainers.
+
+### [AI Voice Agent Cost Per Minute (2026): Vapi, Retell & OpenAI](https://stackrescue.dev/posts/ai-voice-agent-cost/)
+- **Topic:** `ai-agents` · **Updated:** 2026-12-14
+- **Quick Answer:** In 2026, a production AI phone voice agent costs $0.07 to $0.31 per connected minute all-in—never just the headline $0.05 platform fee. Vapi bills $0.05/min hosting plus pass-through STT, LLM, TTS, and Twilio transport (~$0.10–$0.30+/min total); Retell AI bills $0.055/min infra plus chosen voice and LLM (~$0.07–$0.31/min, typically ~$0.11–$0.13/min); ElevenLabs bills $0.08/min for voice agents plus external LLM/telephony; and OpenAI Realtime API averages $0.05–$0.24/min depending on -mini models and prompt caching. Fixed custom builds range from $150–$1,800+.
 
 ### [Bolt.new Error 500: 5 Proven Fixes for WebContainer, Supabase & Netlify](https://stackrescue.dev/posts/bolt-new-error-500/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-06
@@ -88,6 +94,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [n8n Webhook Error Handling: Custom 400/500 Codes & Error Triggers](https://stackrescue.dev/posts/n8n-webhook-error-handling/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-13
 - **Quick Answer:** In n8n, the global Error Trigger workflow executes asynchronously in a separate run and cannot reply to an incoming HTTP webhook caller. To handle webhook errors cleanly and return custom HTTP 400 or 500 JSON codes, set the Webhook node Response Mode to Using 'Respond to Webhook' Node, enable On Error -> Continue (using error output) on risky HTTP Request or database nodes, route failures to a dedicated error Respond to Webhook node with a custom Response Code, and pair that inline response with a global Error Trigger for Slack or email alerts. Fixed freelance fixes typically start at $50–$300.
+
+### [Supabase 500 Error (2026 Fix): Auth Email, Delete User & RLS Loops](https://stackrescue.dev/posts/supabase-500-error/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-14
+- **Quick Answer:** A Supabase 500 error almost always comes from one of four backend triggers: Supabase's built-in test email sender hitting its 2-emails/hour or team-only limit ('Error sending confirmation email'), missing ON DELETE CASCADE foreign keys blocking user deletion ('Database error deleting user'), Row-Level Security infinite recursion (PostgreSQL error 42P17) querying the same table, or a stale PostgREST schema cache. Check Dashboard -> Logs (Auth & Postgres) to isolate the exact error and apply the targeted SQL or SMTP fix.
 
 ### [Supabase RLS Error (42501): Fix Insert, Select & Storage Policy Blocks](https://stackrescue.dev/posts/supabase-rls-error/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-13
