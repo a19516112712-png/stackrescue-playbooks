@@ -1,0 +1,53 @@
+{
+  "name": "StackRescue — Global n8n Error Trigger -> Slack Alert",
+  "meta": {
+    "guide": "https://stackrescue.dev/posts/n8n-webhook-error-handling/",
+    "directory": "https://stackrescue.dev/hire/"
+  },
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "error-trigger-node",
+      "name": "Error Trigger",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://hooks.slack.com/services/REPLACE/WITH/WEBHOOK",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\"text\": \"n8n Workflow Failed: \" + $json.workflow.name + \" | Node: \" + ($json.execution.lastNodeExecuted || \"unknown\") + \" | Error: \" + ($json.execution.error.message || \"unknown\") + \" | Execution: \" + ($json.execution.url || \"N/A\")}"
+      },
+      "id": "slack-webhook-alert",
+      "name": "Post Error to Slack",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        520,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Post Error to Slack",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
