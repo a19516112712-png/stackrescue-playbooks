@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (26)
+## Published Technical Guides & Pricing Benchmarks (27)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -37,6 +37,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [AI Agent Cost per Month in 2026: Text, RAG & Voice Stack Breakdown](https://stackrescue.dev/posts/ai-agent-cost-per-month/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-04
 - **Quick Answer:** In 2026, running a production text or RAG AI agent costs roughly $50–$450/month in direct infrastructure (LLM API tokens, orchestration hosting, and a managed vector database). Production Voice AI agents (such as Vapi + Deepgram + LLM + ElevenLabs + Twilio) average $0.09–$0.20+ per minute all-in—landing near $110/month for 1,000 call minutes, ~$1,579/month for 10,000 minutes, and $6,000+/month when enterprise SLAs and HIPAA compliance add-ons ($2,000/month) apply.
+
+### [AI Agent Token Cost (2026): Raw API Math vs. $0.99–$2.00 SaaS](https://stackrescue.dev/posts/ai-agent-token-cost/)
+- **Topic:** `ai-agents` · **Updated:** 2026-12-15
+- **Quick Answer:** Raw AI agent token costs in 2026 range from $0.15/$0.60 per 1M input/output tokens on GPT-4o-mini (or $0.075–$0.15/$0.30–$0.90 on Gemini Flash) up to $2.50/$10–$15 on GPT-4o and $3.00/$15.00 on Claude Sonnet. Because multi-step agents replay system prompts, tool definitions, and RAG chunks across 3–5 reasoning turns (a 5x–20x loop multiplier), one 4-turn support ticket averages 2,000–4,000 input tokens and 400–800 output tokens—about $0.002 to $0.03 per run in raw API usage, compared to $0.99–$2.00 per resolution on Intercom Fin, Zendesk AI, or Salesforce Agentforce.
 
 ### [AI Automation Agency Cost in 2026: Real Pricing vs. Freelancers](https://stackrescue.dev/posts/ai-automation-agency-cost/)
 - **Topic:** `ai-agents` · **Updated:** 2026-11-30
