@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (31)
+## Published Technical Guides & Pricing Benchmarks (32)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -85,6 +85,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Hire Lovable AI Developers (2026): $50–$1,500 Rescue & Pro Rates](https://stackrescue.dev/posts/hire-lovable-ai-developers/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-14
 - **Quick Answer:** In 2026, hiring a Lovable AI developer or Supabase rescue specialist typically costs $35–$75/hour globally ($50–$450 fixed packages for isolated RLS, Stripe webhook, and auth 500 fixes) or $80–$150+/hour ($450–$1,500+ Fiverr Pro milestones) for full-stack security hardening and custom Edge Functions. Avoid generalist agencies quoting $3,500–$10,000+ rebuilds when your UI already works: sync your Lovable project to GitHub first and start with a scoped Milestone 1 rescue sprint.
+
+### [Hire MCP Developer (2026): Custom Server Rates & Security Checklist](https://stackrescue.dev/posts/hire-mcp-developer/)
+- **Topic:** `ai-agents` · **Updated:** 2026-12-16
+- **Quick Answer:** In 2026, hiring a Model Context Protocol (MCP) developer costs $30–$60/hour for simple read-only local stdio wrappers, $60–$120/hour for mid-level TypeScript or Python MCP SDK builds, and $125–$250+/hour for senior AI architects handling OAuth 2.1 and multi-tenant Streamable HTTP deployments. Fixed-scope custom MCP server projects typically run $1,000–$3,500 for internal Claude Desktop or Cursor read-only tools and $4,000–$17,500+ for production SaaS servers with user-scoped auth and write confirmation prompts, plus $20–$100/month in cloud hosting.
 
 ### [Hire an n8n Expert or Freelancer (2026): $25–$125/hr & Fixed Costs](https://stackrescue.dev/posts/hire-n8n-expert/)
 - **Topic:** `n8n-make` · **Updated:** 2026-11-30
