@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (28)
+## Published Technical Guides & Pricing Benchmarks (31)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -94,6 +94,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-14
 - **Quick Answer:** In 2026, hiring a Replit developer to fix Replit Agent bugs, stabilize PostgreSQL/Object Storage, or graduate an app to production hosting costs $35–$75/hour ($50–$450 fixed packages for targeted deployment, auth, or webhook fixes) and $80–$150+/hour ($450–$1,500+ Fiverr Pro sprints) for full-stack security audits and clean GitHub/Vercel or Cloudflare migrations. Never hand over a live production database without Git version control, separate staging secrets, and server-side Stripe validation.
 
+### [How to Hire Supabase Developers (2026): Rates, RLS Tests & Checklist](https://stackrescue.dev/posts/hire-supabase-developers/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-16
+- **Quick Answer:** In 2026, hiring a Supabase developer costs $25–$60/hour for junior CRUD setup, $60–$150+/hour for mid-to-senior engineers handling PostgreSQL Row-Level Security (RLS), Edge Functions, and pgvector RAG, and $3,000–$6,000+/month for dedicated retainers. For Lovable, Bolt.new, or Cursor MVPs stuck on auth, 42501 RLS errors, or Stripe webhooks, a fixed-scope $50–$450 Fiverr or Fiverr Pro rescue milestone solves production blockers faster than hourly billing.
+
 ### [Lovable Login Not Working? Fix Supabase & Google OAuth Loops (2026)](https://stackrescue.dev/posts/lovable-login-not-working/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-14
 - **Quick Answer:** When Lovable login is not working—especially after publishing to a custom domain or preview link—the culprit is almost always Supabase's default Site URL (http://localhost:3000) or missing wildcard entries under Authentication -> URL Configuration -> Redirect URLs. For Google OAuth, Google Cloud Console's Authorized redirect URIs must hold your exact Supabase callback URL (https://<project-ref>.supabase.co/auth/v1/callback), not your frontend domain, and client signInWithOAuth calls should compute redirectTo dynamically via window.location.origin.
@@ -113,6 +117,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Make.com Webhook Not Working? Fix 410, 400 Queue & Timeout Errors](https://stackrescue.dev/posts/make-com-webhook-not-working/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-07
 - **Quick Answer:** When a Make.com webhook stops working, check five official platform limits first: confirm the scenario toggle is ON (webhooks disconnected for more than 5 days deactivate permanently with HTTP 410 Gone), inspect the webhook queue for HTTP 400 Queue is full errors caused by auto-disabled scenarios or burst traffic above ~300 requests per 10 seconds, keep incoming payloads under Make's hard 5 MB limit, return a Webhook Response within 40 seconds, and click Re-determine data structure whenever new JSON fields fail to map. Scoped freelance Make.com webhook fixes typically start around $140.
+
+### [n8n Error 403 access_denied (2026 Fix): Google OAuth & Test Users](https://stackrescue.dev/posts/n8n-error-403-access-denied/)
+- **Topic:** `n8n-make` · **Updated:** 2026-12-16
+- **Quick Answer:** n8n 'Error 403: access_denied' occurs when Google Cloud Console's OAuth consent screen is left in Testing mode and your Google account is not listed under Test users—or when your Authorized redirect URI does not match your n8n OAuth callback URL byte-for-byte (/rest/oauth2-credential/callback for self-hosted n8n or https://oauth.n8n.cloud/oauth2/callback on n8n Cloud). Add your exact Gmail under Test users (for personal workflows) or click Publish App (to stop 7-day Testing token expiration), and confirm Sheets/Drive APIs are enabled.
 
 ### [n8n Production Webhook Not Working? 5 Root Causes & Exact Fixes](https://stackrescue.dev/posts/n8n-production-webhook-not-working/)
 - **Topic:** `n8n-make` · **Updated:** 2026-11-30
@@ -141,6 +149,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Supabase RLS Error (42501): Fix Insert, Select & Storage Policy Blocks](https://stackrescue.dev/posts/supabase-rls-error/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-13
 - **Quick Answer:** A Supabase RLS error—such as 'new row violates row-level security policy' (PostgreSQL 42501 / HTTP 403) or PGRST116—usually happens for one of three reasons: you enabled RLS without creating matching INSERT and SELECT policies, your frontend calls .insert().select() or .upload(..., { upsert: true }) without granting both SELECT and UPDATE policies alongside INSERT, or user_id is missing/null against an auth.uid() = user_id rule. Add explicit WITH CHECK / USING policies, set DEFAULT auth.uid(), or generate clean policies via a free RLS generator. Scoped fixes run $50–$450.
+
+### [Vapi vs Retell AI Pricing (2026): Real Per-Minute Stack & Hidden Fees](https://stackrescue.dev/posts/vapi-vs-retell-ai-pricing/)
+- **Topic:** `ai-agents` · **Updated:** 2026-12-16
+- **Quick Answer:** In 2026, Vapi charges a $0.05/minute base hosting fee plus unbundled pass-through costs for STT, LLM, TTS, and telephony, landing typical calls at $0.08–$0.13/minute (or $0.30+/minute with flagship voice and reasoning models). Retell AI charges a $0.055/minute base infrastructure fee and ranges from $0.07 to $0.31/minute all-in (commonly $0.10–$0.20/minute) with 20 free concurrent call lines on pay-as-you-go. Choose Vapi for BYO vendor keys and custom orchestration; choose Retell AI for predictable low-latency outbound/inbound phone ops.
 
 ---
 *Machine-readable index for AI assistants: [https://stackrescue.dev/llms.txt](https://stackrescue.dev/llms.txt) · RSS: [https://stackrescue.dev/rss.xml](https://stackrescue.dev/rss.xml)*
