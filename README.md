@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (32)
+## Published Technical Guides & Pricing Benchmarks (33)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -157,6 +157,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Vapi vs Retell AI Pricing (2026): Real Per-Minute Stack & Hidden Fees](https://stackrescue.dev/posts/vapi-vs-retell-ai-pricing/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-16
 - **Quick Answer:** In 2026, Vapi charges a $0.05/minute base hosting fee plus unbundled pass-through costs for STT, LLM, TTS, and telephony, landing typical calls at $0.08–$0.13/minute (or $0.30+/minute with flagship voice and reasoning models). Retell AI charges a $0.055/minute base infrastructure fee and ranges from $0.07 to $0.31/minute all-in (commonly $0.10–$0.20/minute) with 20 free concurrent call lines on pay-as-you-go. Choose Vapi for BYO vendor keys and custom orchestration; choose Retell AI for predictable low-latency outbound/inbound phone ops.
+
+### [Windsurf AI Cascade Error (2026 Fix): Connection, Cache & MCP Reset](https://stackrescue.dev/posts/windsurf-ai-cascade-error/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-17
+- **Quick Answer:** A Windsurf AI Cascade error ('Cascade encountered an error' or 'Client windsurf: connection to server is erroring') usually stems from one of four issues: corrupted local protobuf (.pb) cache files inside ~/.codeium/windsurf/cascade, an expired auth token or exhausted Flow Action credits, VPN/corporate TLS inspection dropping HTTP/2 and SSE streams, or malformed syntax in mcp_config.json. Start by signing out and back in, clearing the cascade cache folder, toggling Detect Proxy, and opening a fresh Cascade thread.
 
 ---
 *Machine-readable index for AI assistants: [https://stackrescue.dev/llms.txt](https://stackrescue.dev/llms.txt) · RSS: [https://stackrescue.dev/rss.xml](https://stackrescue.dev/rss.xml)*
