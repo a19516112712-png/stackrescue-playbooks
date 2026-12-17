@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (33)
+## Published Technical Guides & Pricing Benchmarks (34)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -101,6 +101,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [How to Hire Supabase Developers (2026): Rates, RLS Tests & Checklist](https://stackrescue.dev/posts/hire-supabase-developers/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-16
 - **Quick Answer:** In 2026, hiring a Supabase developer costs $25–$60/hour for junior CRUD setup, $60–$150+/hour for mid-to-senior engineers handling PostgreSQL Row-Level Security (RLS), Edge Functions, and pgvector RAG, and $3,000–$6,000+/month for dedicated retainers. For Lovable, Bolt.new, or Cursor MVPs stuck on auth, 42501 RLS errors, or Stripe webhooks, a fixed-scope $50–$450 Fiverr or Fiverr Pro rescue milestone solves production blockers faster than hourly billing.
+
+### [LangGraph vs n8n (2026): Agent Pricing, Self-Hosting & Use Cases](https://stackrescue.dev/posts/langgraph-vs-n8n/)
+- **Topic:** `ai-agents` · **Updated:** 2026-12-17
+- **Quick Answer:** Choose LangGraph when you need a code-first Python or TypeScript graph engine for cyclic multi-agent reasoning, durable state checkpoints, and granular version control—free as an MIT library locally, or $39/seat/month plus metered compute/trace usage on LangSmith Plus for managed cloud Agent Servers (with VPC self-hosting gated behind Enterprise). Choose n8n when connecting 1,000+ SaaS apps and webhooks quickly via visual workflows, paying $20–$60/month on n8n Cloud or just $5–$15/month on a self-hosted Community Edition VPS with unlimited executions.
 
 ### [Lovable Login Not Working? Fix Supabase & Google OAuth Loops (2026)](https://stackrescue.dev/posts/lovable-login-not-working/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-14
