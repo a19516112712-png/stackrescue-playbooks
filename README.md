@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (34)
+## Published Technical Guides & Pricing Benchmarks (35)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -77,6 +77,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Hire AI Agent Developers in 2026: Real Rates, Budgets & Vetting](https://stackrescue.dev/posts/hire-ai-agent-developers/)
 - **Topic:** `ai-agents` · **Updated:** 2026-11-30
 - **Quick Answer:** In 2026, hiring freelance AI agent developers costs $30–$65/hour for basic no-code automations, $65–$120/hour for mid-level RAG and API agents, and $120–$200/hour for senior stateful multi-agent engineers. Fixed-scope builds run $500–$2,500 for a single lead-capture or FAQ agent and $3,000–$15,000 for multi-channel CRM integrations—making a vetted Fiverr Pro specialist far cheaper than locking into a $20,000+ agency contract.
+
+### [Hire Base44 Developers (2026): Hourly Rates, GitHub Export & Rescue](https://stackrescue.dev/posts/hire-base44-developers/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-18
+- **Quick Answer:** In 2026, hiring a Base44 developer ranges from $20–$30/hour for offshore implementation help to a ~$85/hour median for vetted Base44 partner specialists, while scoped fixed packages run ~$497 for a production security audit, ~$1,500 for a single bug-fix sprint, $2,999–$3,999 for a Base44-to-Supabase migration, and $4,500–$15,000+ for full custom MVPs. Before hiring, confirm your account is on at least Base44 Builder ($40/month annual) so GitHub export and backend functions are unlocked.
 
 ### [Hire Cursor Developers (2026): Hourly Rates & Code Rescue Checklist](https://stackrescue.dev/posts/hire-cursor-developers/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-14
