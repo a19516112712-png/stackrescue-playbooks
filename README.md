@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (35)
+## Published Technical Guides & Pricing Benchmarks (36)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -145,6 +145,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [n8n Self-Hosted Pricing in 2026: Free CE vs. Cloud & Business Costs](https://stackrescue.dev/posts/n8n-self-hosted-pricing/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-05
 - **Quick Answer:** n8n Self-Hosted Community Edition is free under the Sustainable Use License with unlimited workflow executions—your only recurring cost is a $6–$30/month VPS (2–4 GB RAM) plus automated backups. Paid self-hosting starts at the Business plan (€667/month billed annually for 40,000 executions, SSO, Git version control, and multiple environments; startups under 20 staff and €5M funding can apply for 50% off), while managed n8n Cloud starts at €20/month (Starter, 2,500 executions) and €50/month (Pro, 10,000 executions).
+
+### [n8n Telegram Webhook Error (2026 Fix): HTTPS, 409 & WEBHOOK_URL](https://stackrescue.dev/posts/n8n-telegram-webhook-error/)
+- **Topic:** `n8n-make` · **Updated:** 2026-12-18
+- **Quick Answer:** An n8n Telegram webhook error almost always comes from three configuration mismatches: n8n lacks a public HTTPS WEBHOOK_URL (triggering Telegram's 'Bad Request: bad webhook: An HTTPS URL must be provided'), your reverse proxy exposes an unsupported port outside Telegram's allowlist (443, 80, 88, 8443), or toggling between n8n Test and Active production workflows overwrites the single webhook Telegram allows per bot token (or collides with getUpdates polling, causing 409 Conflict). Set WEBHOOK_URL + N8N_PROXY_HOPS=1, inspect getWebhookInfo, and separate dev vs. prod bots.
 
 ### [n8n Webhook CORS Error (2026 Fix): Preflight OPTIONS & Nginx Headers](https://stackrescue.dev/posts/n8n-webhook-cors-error/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-02
