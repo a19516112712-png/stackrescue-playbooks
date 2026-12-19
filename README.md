@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (36)
+## Published Technical Guides & Pricing Benchmarks (37)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -165,6 +165,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Supabase RLS Error (42501): Fix Insert, Select & Storage Policy Blocks](https://stackrescue.dev/posts/supabase-rls-error/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-13
 - **Quick Answer:** A Supabase RLS error—such as 'new row violates row-level security policy' (PostgreSQL 42501 / HTTP 403) or PGRST116—usually happens for one of three reasons: you enabled RLS without creating matching INSERT and SELECT policies, your frontend calls .insert().select() or .upload(..., { upsert: true }) without granting both SELECT and UPDATE policies alongside INSERT, or user_id is missing/null against an auth.uid() = user_id rule. Add explicit WITH CHECK / USING policies, set DEFAULT auth.uid(), or generate clean policies via a free RLS generator. Scoped fixes run $50–$450.
+
+### [Supabase Storage RLS Error (2026 Fix): storage.objects & upsert: true](https://stackrescue.dev/posts/supabase-storage-rls-error/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-19
+- **Quick Answer:** A Supabase Storage RLS error ('new row violates row-level security policy' or HTTP 403 StorageApiError) happens because Supabase Storage denies all access on storage.objects by default. Even when an INSERT policy exists, uploading with upsert: true executes INSERT ... ON CONFLICT ... RETURNING *, which silently fails unless matching SELECT and UPDATE policies are also defined. Add owner-scoped policies matching bucket_id and (storage.foldername(name))[1] = auth.uid()::text (never disable RLS or expose service_role on the client).
 
 ### [Vapi vs Retell AI Pricing (2026): Real Per-Minute Stack & Hidden Fees](https://stackrescue.dev/posts/vapi-vs-retell-ai-pricing/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-16
