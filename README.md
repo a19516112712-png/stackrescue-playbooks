@@ -70,7 +70,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-03
 - **Quick Answer:** To fix a vibe-coded app safely for production, stop prompting in circles and lock down four layers in order: enable database Row-Level Security (RLS) on every table, purge exposed API keys from frontend bundles, move pricing and permission checks from client JavaScript to server routes, and add error handling plus retry logic to webhooks. Agency cleanup runs $2,500–$20,000 for MVP stabilization, while a vetted freelance or Fiverr Pro rescue sprint typically starts at $50–$1,500.
 
-### [Hire an Agentic AI Engineer: Full-Time Salary vs. Fractional Cost](https://stackrescue.dev/posts/hire-agentic-ai-engineer/)
+### [Hire an Agentic AI Engineer (2026): $185k Salary vs. $1.8k Pro](https://stackrescue.dev/posts/hire-agentic-ai-engineer/)
 - **Topic:** `ai-agents` · **Updated:** 2026-11-30
 - **Quick Answer:** Hiring a full-time US Agentic AI Engineer in 2026 requires $185,000–$265,000 total compensation for mid-level talent and $275,000–$400,000+ for senior engineers—plus months of recruiting overhead. Unless AI orchestration is your core product, starting with a vetted Fiverr Pro specialist or fractional contractor ($1,800–$15,000 per scoped build) lets you ship production stateful workflows in weeks at a fraction of full-time payroll.
 
@@ -98,7 +98,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **Topic:** `n8n-make` · **Updated:** 2026-11-30
 - **Quick Answer:** In 2026, hiring an n8n expert costs $25–$45/hour for junior node wiring, $40–$100/hour for mid-level API and error-handling specialists, and $125–$250+/hour for senior self-hosted Docker and AI/RAG architects. Fixed project pricing averages $300–$1,000 for a single workflow and $1,500–$3,500 for multi-step integrated systems—compared to $1,200–$5,000/month for agency retainers.
 
-### [Hire a Replit Developer (2026): Deploy Rescue Rates & Vetting](https://stackrescue.dev/posts/hire-replit-developer/)
+### [Hire a Replit Developer (2026): $50–$1,500 Rescue & Deploy Rates](https://stackrescue.dev/posts/hire-replit-developer/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-14
 - **Quick Answer:** In 2026, hiring a Replit developer to fix Replit Agent bugs, stabilize PostgreSQL/Object Storage, or graduate an app to production hosting costs $35–$75/hour ($50–$450 fixed packages for targeted deployment, auth, or webhook fixes) and $80–$150+/hour ($450–$1,500+ Fiverr Pro sprints) for full-stack security audits and clean GitHub/Vercel or Cloudflare migrations. Never hand over a live production database without Git version control, separate staging secrets, and server-side Stripe validation.
 
@@ -114,7 +114,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-14
 - **Quick Answer:** When Lovable login is not working—especially after publishing to a custom domain or preview link—the culprit is almost always Supabase's default Site URL (http://localhost:3000) or missing wildcard entries under Authentication -> URL Configuration -> Redirect URLs. For Google OAuth, Google Cloud Console's Authorized redirect URIs must hold your exact Supabase callback URL (https://<project-ref>.supabase.co/auth/v1/callback), not your frontend domain, and client signInWithOAuth calls should compute redirectTo dynamically via window.location.origin.
 
-### [Lovable Pricing & Supabase Cost (2026): $0 Free vs $50/mo Production](https://stackrescue.dev/posts/lovable-supabase-pricing/)
+### [Lovable Pricing (2026): $0 Free vs. $50/mo Supabase Production](https://stackrescue.dev/posts/lovable-supabase-pricing/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-01
 - **Quick Answer:** Running a Lovable + Supabase app costs $0/month on free tiers (capped at 30 Lovable build credits/month and Supabase auto-pausing after 7 days of inactivity) and starts at $50/month for a minimum production setup ($25/month Lovable Pro 100 credits + $25/month Supabase Pro with 8 GB Postgres, 250 GB egress, and a $10 compute credit covering one Micro instance). The biggest hidden expense is burning $100–$480/month on extra Lovable credits debugging auth, RLS, or Stripe bugs instead of exporting to GitHub.
 
@@ -154,7 +154,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **Topic:** `n8n-make` · **Updated:** 2026-12-18
 - **Quick Answer:** An n8n Telegram webhook error almost always comes from three configuration mismatches: n8n lacks a public HTTPS WEBHOOK_URL (triggering Telegram's 'Bad Request: bad webhook: An HTTPS URL must be provided'), your reverse proxy exposes an unsupported port outside Telegram's allowlist (443, 80, 88, 8443), or toggling between n8n Test and Active production workflows overwrites the single webhook Telegram allows per bot token (or collides with getUpdates polling, causing 409 Conflict). Set WEBHOOK_URL + N8N_PROXY_HOPS=1, inspect getWebhookInfo, and separate dev vs. prod bots.
 
-### [n8n Webhook CORS Error (2026 Fix): Preflight OPTIONS & Nginx Headers](https://stackrescue.dev/posts/n8n-webhook-cors-error/)
+### [n8n Webhook CORS Error (2026 Fix): Preflight 204 & Nginx Headers](https://stackrescue.dev/posts/n8n-webhook-cors-error/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-02
 - **Quick Answer:** An n8n webhook CORS error happens for one of three reasons: your Webhook node lacks the frontend domain under Options -> Allowed Origins (CORS), the browser's automatic OPTIONS preflight request fails (often returning 404 on an inactive workflow or 403 behind a proxy), or BOTH n8n and Nginx append Access-Control-Allow-Origin—producing a 'contains multiple values' browser block. Pick one single layer to emit CORS headers (or use proxy_hide_header in Nginx) and verify with curl -i -X OPTIONS.
 
