@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (37)
+## Published Technical Guides & Pricing Benchmarks (38)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -129,6 +129,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Make.com Webhook Not Working? Fix 410, 400 Queue & Timeout Errors](https://stackrescue.dev/posts/make-com-webhook-not-working/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-07
 - **Quick Answer:** When a Make.com webhook stops working, check five official platform limits first: confirm the scenario toggle is ON (webhooks disconnected for more than 5 days deactivate permanently with HTTP 410 Gone), inspect the webhook queue for HTTP 400 Queue is full errors caused by auto-disabled scenarios or burst traffic above ~300 requests per 10 seconds, keep incoming payloads under Make's hard 5 MB limit, return a Webhook Response within 40 seconds, and click Re-determine data structure whenever new JSON fields fail to map. Scoped freelance Make.com webhook fixes typically start around $140.
+
+### [n8n Discord Webhook Error (2026 Fix): 400, 429 & 50035 JSON Limits](https://stackrescue.dev/posts/n8n-discord-webhook-error/)
+- **Topic:** `n8n-make` · **Updated:** 2026-12-20
+- **Quick Answer:** An n8n Discord webhook error typically maps to one of five Discord API responses: code 50006 ('Cannot send an empty message' when dynamic expressions evaluate blank), code 50035 ('Invalid Form Body' when content exceeds 2,000 chars, embed descriptions exceed 4,096 chars, total embeds exceed 6,000 chars, or colors pass hex strings instead of decimal integers), code 10015 ('Unknown Webhook' for deleted or truncated URLs), HTTP 429 rate limits (requiring Loop Over Items + Wait using retry_after), or Cloudflare 1010 User-Agent blocks. Switch briefly to an HTTP Request node to inspect the raw Discord JSON response.
 
 ### [n8n Error 403 access_denied (2026 Fix): Google OAuth & Test Users](https://stackrescue.dev/posts/n8n-error-403-access-denied/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-16
