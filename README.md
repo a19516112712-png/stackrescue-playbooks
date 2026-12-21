@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (39)
+## Published Technical Guides & Pricing Benchmarks (40)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -161,6 +161,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [n8n Webhook CORS Error (2026 Fix): Preflight 204 & Nginx Headers](https://stackrescue.dev/posts/n8n-webhook-cors-error/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-02
 - **Quick Answer:** An n8n webhook CORS error happens for one of three reasons: your Webhook node lacks the frontend domain under Options -> Allowed Origins (CORS), the browser's automatic OPTIONS preflight request fails (often returning 404 on an inactive workflow or 403 behind a proxy), or BOTH n8n and Nginx append Access-Control-Allow-Origin—producing a 'contains multiple values' browser block. Pick one single layer to emit CORS headers (or use proxy_hide_header in Nginx) and verify with curl -i -X OPTIONS.
+
+### [n8n Webhook Error 500 (2026 Fix): Workflow Could Not Be Started](https://stackrescue.dev/posts/n8n-webhook-error-500/)
+- **Topic:** `n8n-make` · **Updated:** 2026-12-21
+- **Quick Answer:** An n8n webhook error 500 ('Error in workflow' or 'Workflow could not be started!') means the HTTP request reached n8n, but execution crashed before returning a valid response. In 2026 production setups, five root causes account for nearly every case: a branch that never reaches a Respond to Webhook node, an unhandled downstream node exception, an incoming JSON or binary body exceeding the 16 MiB default N8N_PAYLOAD_SIZE_MAX limit, a stale webhook registration needing an Active toggle cycle, or invisible whitespace inside custom headers. Check n8n Executions first to isolate instant crashes from proxy timeouts.
 
 ### [n8n Webhook Error Handling: Custom 400/500 Codes & Error Triggers](https://stackrescue.dev/posts/n8n-webhook-error-handling/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-13
