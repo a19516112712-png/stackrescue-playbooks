@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (38)
+## Published Technical Guides & Pricing Benchmarks (39)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -109,6 +109,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [LangGraph vs n8n (2026): Agent Pricing, Self-Hosting & Use Cases](https://stackrescue.dev/posts/langgraph-vs-n8n/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-17
 - **Quick Answer:** Choose LangGraph when you need a code-first Python or TypeScript graph engine for cyclic multi-agent reasoning, durable state checkpoints, and granular version control—free as an MIT library locally, or $39/seat/month plus metered compute/trace usage on LangSmith Plus for managed cloud Agent Servers (with VPC self-hosting gated behind Enterprise). Choose n8n when connecting 1,000+ SaaS apps and webhooks quickly via visual workflows, paying $20–$60/month on n8n Cloud or just $5–$15/month on a self-hosted Community Edition VPS with unlimited executions.
+
+### [Lovable Cloud vs Supabase Pricing (2026): Real Costs & Lock-In](https://stackrescue.dev/posts/lovable-cloud-vs-supabase-pricing/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-21
+- **Quick Answer:** Lovable Cloud (built on open-source Supabase Postgres inside Lovable) charges through Lovable's unified credit balance: frontend hosting is free, Free includes 20 monthly Cloud credits (plus 4 AI credits and 1 connector credit), Pro starts at $25/month (100 credits, with top-ups such as $15 per 50 credits), and live backend queries consume 'run credits.' Standalone Supabase Pro costs a flat $25/month per organization with a $10 compute credit covering one Micro instance, 8 GB disk, 250 GB egress, 100k MAUs, and full database ownership. Use Lovable Cloud for rapid prototypes; use standalone Supabase for production apps needing predictable billing and zero lock-in.
 
 ### [Lovable Login Not Working? Fix Supabase & Google OAuth Loops (2026)](https://stackrescue.dev/posts/lovable-login-not-working/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-14
