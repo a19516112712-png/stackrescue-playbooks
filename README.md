@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (41)
+## Published Technical Guides & Pricing Benchmarks (42)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -173,6 +173,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [n8n Webhook Error Handling: Custom 400/500 Codes & Error Triggers](https://stackrescue.dev/posts/n8n-webhook-error-handling/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-13
 - **Quick Answer:** In n8n, the global Error Trigger workflow executes asynchronously in a separate run and cannot reply to an incoming HTTP webhook caller. To handle webhook errors cleanly and return custom HTTP 400 or 500 JSON codes, set the Webhook node Response Mode to Using 'Respond to Webhook' Node, enable On Error -> Continue (using error output) on risky HTTP Request or database nodes, route failures to a dedicated error Respond to Webhook node with a custom Response Code, and pair that inline response with a global Error Trigger for Slack or email alerts. Fixed freelance fixes typically start at $50–$300.
+
+### [Retell AI API Pricing (2026): Per-Minute Stack, Add-Ons & Hidden Fees](https://stackrescue.dev/posts/retell-ai-api-pricing/)
+- **Topic:** `ai-agents` · **Updated:** 2026-12-22
+- **Quick Answer:** In 2026, Retell AI API pricing uses a pay-as-you-go component model ranging from $0.07 to $0.44 per connected minute (with typical production agents averaging $0.10–$0.20/minute). Every call stacks four core layers: $0.055/min Retell voice infrastructure, $0.002–$0.32/min LLM reasoning, $0.015–$0.10/min TTS voice synthesis, and $0.015/min Retell US telephony ($0/min Retell telephony fee with a BYO SIP trunk). Calls are billed to the nearest second only while connected—billing stops upon warm transfer to a human. Accounts include $10 free test credits, 20 free concurrent call lines, and 10 free knowledge bases.
 
 ### [Supabase 500 Error (2026 Fix): Auth Email, Delete User & RLS Loops](https://stackrescue.dev/posts/supabase-500-error/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-14
