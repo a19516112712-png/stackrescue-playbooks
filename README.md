@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (43)
+## Published Technical Guides & Pricing Benchmarks (44)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -181,6 +181,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Retell AI API Pricing (2026): Per-Minute Stack, Add-Ons & Hidden Fees](https://stackrescue.dev/posts/retell-ai-api-pricing/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-22
 - **Quick Answer:** In 2026, Retell AI API pricing uses a pay-as-you-go component model ranging from $0.07 to $0.44 per connected minute (with typical production agents averaging $0.10–$0.20/minute). Every call stacks four core layers: $0.055/min Retell voice infrastructure, $0.002–$0.32/min LLM reasoning, $0.015–$0.10/min TTS voice synthesis, and $0.015/min Retell US telephony ($0/min Retell telephony fee with a BYO SIP trunk). Calls are billed to the nearest second only while connected—billing stops upon warm transfer to a human. Accounts include $10 free test credits, 20 free concurrent call lines, and 10 free knowledge bases.
+
+### [Supabase 500 Error Sending Confirmation Email (2026 SMTP Fix)](https://stackrescue.dev/posts/supabase-500-error-sending-confirmation-email/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-23
+- **Quick Answer:** The Supabase HTTP 500 'Error sending confirmation email' message means the user row was created in auth.users, but Supabase Auth failed to hand off the verification email. The #1 cause is still using Supabase's built-in test mailer—strictly capped at 2 emails per hour and restricted to project team members. To fix it for production, inspect Dashboard -> Logs -> Auth Logs for the exact underlying SMTP error, configure Custom SMTP (Resend, Brevo, SendGrid, or AWS SES) using port 587 (STARTTLS) or 465 (TLS) with no http:// prefix in the host, match a verified sender domain, and remove trailing spaces or broken Go template variables like {{ .ConfirmationURL }}.
 
 ### [Supabase 500 Error (2026 Fix): Auth Email, Delete User & RLS Loops](https://stackrescue.dev/posts/supabase-500-error/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-14
