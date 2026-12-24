@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (44)
+## Published Technical Guides & Pricing Benchmarks (45)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -149,6 +149,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [n8n Error 403 access_denied (2026 Fix): Google OAuth & Test Users](https://stackrescue.dev/posts/n8n-error-403-access-denied/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-16
 - **Quick Answer:** n8n 'Error 403: access_denied' occurs when Google Cloud Console's OAuth consent screen is left in Testing mode and your Google account is not listed under Test users—or when your Authorized redirect URI does not match your n8n OAuth callback URL byte-for-byte (/rest/oauth2-credential/callback for self-hosted n8n or https://oauth.n8n.cloud/oauth2/callback on n8n Cloud). Add your exact Gmail under Test users (for personal workflows) or click Publish App (to stop 7-day Testing token expiration), and confirm Sheets/Drive APIs are enabled.
+
+### [n8n Error 403 Authorization Data Is Wrong (2026 Webhook & Header Fix)](https://stackrescue.dev/posts/n8n-error-403-authorization-data-is-wrong/)
+- **Topic:** `n8n-make` · **Updated:** 2026-12-24
+- **Quick Answer:** The n8n HTTP 403 'Authorization data is wrong!' error means an incoming Webhook trigger—or an upstream n8n endpoint such as an Academy assessment URL—rejected the request's auth header. The four most common causes are a header name or casing mismatch (for example, missing the exact 'Bearer ' prefix or wrong X-API-KEY name), trailing whitespace pasted into an n8n Header Auth credential, missing dual headers on assessment calls (requiring both X-API-KEY and x-assessment-id), or a reverse proxy like Nginx stripping the Authorization header. Test briefly with curl and inspect the exact received headers object before tightening production auth.
 
 ### [n8n Production Webhook Not Working? 5 Root Causes & Exact Fixes](https://stackrescue.dev/posts/n8n-production-webhook-not-working/)
 - **Topic:** `n8n-make` · **Updated:** 2026-11-30
