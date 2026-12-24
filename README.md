@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (45)
+## Published Technical Guides & Pricing Benchmarks (46)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -53,6 +53,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [AI Voice Agent Cost Per Minute (2026): Vapi, Retell & OpenAI](https://stackrescue.dev/posts/ai-voice-agent-cost/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-14
 - **Quick Answer:** In 2026, a production AI phone voice agent costs $0.07 to $0.31 per connected minute all-in—never just the headline $0.05 platform fee. Vapi bills $0.05/min hosting plus pass-through STT, LLM, TTS, and Twilio transport (~$0.10–$0.30+/min total); Retell AI bills $0.055/min infra plus chosen voice and LLM (~$0.07–$0.31/min, typically ~$0.11–$0.13/min); ElevenLabs bills $0.08/min for voice agents plus external LLM/telephony; and OpenAI Realtime API averages $0.05–$0.24/min depending on -mini models and prompt caching. Fixed custom builds range from $150–$1,800+.
+
+### [Base44 Error 500 (2026 Fix): Internal Server Error & Function Crashes](https://stackrescue.dev/posts/base44-error-500/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-24
+- **Quick Answer:** A Base44 Error 500 (Internal Server Error) means Base44's server or Deno backend runtime failed while processing a page load, form submission, or function call. Before burning AI Message Credits asking chat to 'fix it', check five causes in order: (1) an active Base44 platform outage, (2) a stale browser cache (Ctrl/Cmd+Shift+R), (3) the immediately preceding prompt edit (revert via workspace history), (4) an unhandled exception or timeout inside a Deno backend function, or (5) a missing/mismatched environment secret name in project settings. Cleanly redeploy after fixing secrets or roll back cleanly via Builder-plan GitHub sync.
 
 ### [Base44 Rate Limit Exceeded Error (2026 Fix): Stop HTTP 429 Loops](https://stackrescue.dev/posts/base44-error-rate-limit-exceeded/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-15
