@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (46)
+## Published Technical Guides & Pricing Benchmarks (47)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -129,6 +129,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Lovable Login Not Working? Fix Supabase & Google OAuth Loops (2026)](https://stackrescue.dev/posts/lovable-login-not-working/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-14
 - **Quick Answer:** When Lovable login is not working—especially after publishing to a custom domain or preview link—the culprit is almost always Supabase's default Site URL (http://localhost:3000) or missing wildcard entries under Authentication -> URL Configuration -> Redirect URLs. For Google OAuth, Google Cloud Console's Authorized redirect URIs must hold your exact Supabase callback URL (https://<project-ref>.supabase.co/auth/v1/callback), not your frontend domain, and client signInWithOAuth calls should compute redirectTo dynamically via window.location.origin.
+
+### [Lovable Stripe Webhook Secret (2026 Fix): 401 JWT & 400 Signature Errors](https://stackrescue.dev/posts/lovable-stripe-webhook-secret/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-25
+- **Quick Answer:** To wire a Lovable Stripe webhook secret (whsec_...) cleanly inside a Supabase Edge Function in 2026, solve three traps in order: (1) prevent HTTP 401 'Missing authorization header' by adding verify_jwt = false under [functions.stripe-webhook] in supabase/config.toml (Stripe cannot send Supabase user JWTs), (2) prevent HTTP 400 'Webhook signature verification failed' by reading the exact raw string via await req.text() (never req.json()) and calling await stripe.webhooks.constructEventAsync(...) with Stripe.createSubtleCryptoProvider(), and (3) initialize the Supabase database client with SUPABASE_SERVICE_ROLE_KEY inside the Edge Function so RLS permits updating customer subscriptions after payment.
 
 ### [Lovable Pricing (2026): $0 Free vs. $50/mo Supabase Production](https://stackrescue.dev/posts/lovable-supabase-pricing/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-01
