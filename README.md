@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (47)
+## Published Technical Guides & Pricing Benchmarks (48)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -65,6 +65,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Base44 Pricing Plans (2026): Free to Elite Credits & GitHub Export](https://stackrescue.dev/posts/base44-pricing-plans/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-23
 - **Quick Answer:** In 2026, Base44 pricing plans span five core tiers billed with a dual-credit system (Message Credits for AI building plus Integration Credits for runtime API, email, and AI actions): Free ($0, 25 message / 100 integration credits, max 5 apps), Starter ($16/mo annual or $20/mo monthly, 100 / 2,000 credits), Builder ($40/mo annual or $50/mo monthly, 250 / 10,000 credits plus GitHub sync), Pro ($80/mo annual or $100/mo monthly, 500 / 20,000 credits), and Elite (from $160/mo annual or $200/mo monthly, 1,200+ / 50,000+ credits). Annual billing saves roughly 20%, and upgrading to Builder unlocks GitHub export so you avoid burning Pro/Elite credits chasing stubborn bugs.
+
+### [Base44 Stripe Webhook (2026 Fix): 400 Signature & Service Role Errors](https://stackrescue.dev/posts/base44-stripe-webhook/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-25
+- **Quick Answer:** To wire a Base44 Stripe webhook reliably inside a Base44 Deno backend function in 2026, fix four exact traps in order: (1) read the untouched raw payload via await req.text() (never req.json()) before verification, (2) call await stripe.webhooks.constructEventAsync(...) with Stripe.createSubtleCryptoProvider() because synchronous constructEvent() crashes inside Deno, (3) store the endpoint-specific whsec_... signing secret in Base44 Environment Secrets (separate values for Test vs. Live mode), and (4) perform database writes using base44.asServiceRole.entities because incoming Stripe POST requests carry no logged-in user session.
 
 ### [Bolt.new Error 500: 5 Proven Fixes for WebContainer, Supabase & Netlify](https://stackrescue.dev/posts/bolt-new-error-500/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-06
