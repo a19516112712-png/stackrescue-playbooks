@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (49)
+## Published Technical Guides & Pricing Benchmarks (50)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -145,6 +145,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Lovable Pricing (2026): $0 Free vs. $50/mo Supabase Production](https://stackrescue.dev/posts/lovable-supabase-pricing/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-01
 - **Quick Answer:** Running a Lovable + Supabase app costs $0/month on free tiers (capped at 30 Lovable build credits/month and Supabase auto-pausing after 7 days of inactivity) and starts at $50/month for a minimum production setup ($25/month Lovable Pro 100 credits + $25/month Supabase Pro with 8 GB Postgres, 250 GB egress, and a $10 compute credit covering one Micro instance). The biggest hidden expense is burning $100–$480/month on extra Lovable credits debugging auth, RLS, or Stripe bugs instead of exporting to GitHub.
+
+### [Lovable Supabase RLS (2026 Fix): Scanner Warnings, 42P17 & [] Reads](https://stackrescue.dev/posts/lovable-supabase-rls/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-26
+- **Quick Answer:** To harden Lovable Supabase RLS cleanly in 2026—without breaking your app or tripping Lovable's Security Scanner—fix four Lovable-specific patterns in order: (1) replace permissive USING (true) / WITH CHECK (true) rules with authenticated owner checks ((SELECT auth.uid()) = user_id), (2) break Postgres 42P17 infinite recursion loops on team/workspace tables by moving membership lookups into a private schema SECURITY DEFINER function, (3) wait for supabase.auth.getSession() before firing React useEffect queries so auth.uid() is never null, and (4) keep Stripe or admin mutations inside server-only Edge Functions using SUPABASE_SERVICE_ROLE_KEY.
 
 ### [Lovable Supabase Storage Quota Exceeded? Fix 500 MB DB & 1 GB Limits](https://stackrescue.dev/posts/lovable-supabase-storage-quota/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-09
