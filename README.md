@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (48)
+## Published Technical Guides & Pricing Benchmarks (49)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -133,6 +133,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Lovable Login Not Working? Fix Supabase & Google OAuth Loops (2026)](https://stackrescue.dev/posts/lovable-login-not-working/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-14
 - **Quick Answer:** When Lovable login is not working—especially after publishing to a custom domain or preview link—the culprit is almost always Supabase's default Site URL (http://localhost:3000) or missing wildcard entries under Authentication -> URL Configuration -> Redirect URLs. For Google OAuth, Google Cloud Console's Authorized redirect URIs must hold your exact Supabase callback URL (https://<project-ref>.supabase.co/auth/v1/callback), not your frontend domain, and client signInWithOAuth calls should compute redirectTo dynamically via window.location.origin.
+
+### [Lovable Stripe Checkout (2026 Setup & Fix): Live Price IDs & Portal](https://stackrescue.dev/posts/lovable-stripe-checkout/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-26
+- **Quick Answer:** To launch Lovable Stripe Checkout cleanly in 2026 without live-mode crashes, build a Supabase Edge Function (create-checkout) that accepts a validated Stripe price_... ID, attaches client_reference_id (the logged-in Supabase user UUID) so checkout emails never orphan accounts, and returns session.url for redirect. When switching from Test Mode to Live Mode, replace all three environment artifacts together: swap sk_test_ for sk_live_, recreate products in Live Mode to obtain new live price_... IDs, clear test cus_... customer IDs from your profiles table, and activate Stripe's Customer Portal once in Dashboard settings.
 
 ### [Lovable Stripe Webhook Secret (2026 Fix): 401 JWT & 400 Signature Errors](https://stackrescue.dev/posts/lovable-stripe-webhook-secret/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-25
