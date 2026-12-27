@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (50)
+## Published Technical Guides & Pricing Benchmarks (51)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -201,6 +201,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [n8n Webhook Error Handling: Custom 400/500 Codes & Error Triggers](https://stackrescue.dev/posts/n8n-webhook-error-handling/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-13
 - **Quick Answer:** In n8n, the global Error Trigger workflow executes asynchronously in a separate run and cannot reply to an incoming HTTP webhook caller. To handle webhook errors cleanly and return custom HTTP 400 or 500 JSON codes, set the Webhook node Response Mode to Using 'Respond to Webhook' Node, enable On Error -> Continue (using error output) on risky HTTP Request or database nodes, route failures to a dedicated error Respond to Webhook node with a custom Response Code, and pair that inline response with a global Error Trigger for Slack or email alerts. Fixed freelance fixes typically start at $50–$300.
+
+### [n8n WhatsApp Webhook Verify Token (2026): Fix Meta hub.challenge](https://stackrescue.dev/posts/n8n-whatsapp-webhook-verify-token/)
+- **Topic:** `n8n-make` · **Updated:** 2026-12-27
+- **Quick Answer:** To resolve an n8n WhatsApp webhook verify token failure ('The callback URL or verify token couldn't be validated' / Meta error #2200) in 2026, match Meta's exact GET handshake rules: (1) toggle your n8n workflow Active and paste the permanent Production URL (/webhook/..., never /webhook-test/...), (2) if using the native WhatsApp Trigger node, enter any strong token string in Meta's Verify Token field while Active—n8n responds automatically, (3) if using a generic Webhook node, enable Allow Multiple HTTP Methods (GET + POST), verify hub.verify_token, and connect a Respond to Webhook node set to Text (plain text, never JSON) returning ={{ $json.query['hub.challenge'] }}, and (4) ensure valid HTTPS SSL with no 301/302 redirects and subscribe to the 'messages' field.
 
 ### [Retell AI API Pricing (2026): Per-Minute Stack, Add-Ons & Hidden Fees](https://stackrescue.dev/posts/retell-ai-api-pricing/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-22
