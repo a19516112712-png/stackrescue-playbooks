@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (51)
+## Published Technical Guides & Pricing Benchmarks (52)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -77,6 +77,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Claude Code Developer for Hire (2026): $40–$150/hr Rates & Vetting](https://stackrescue.dev/posts/claude-code-developer-for-hire/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-11-30
 - **Quick Answer:** In 2026, hiring a Claude Code developer or vibe-coding rescue engineer typically costs $40–$75/hour for mid-level bug fixes (Supabase RLS, Stripe webhooks, auth, deployment) and $80–$150+/hour for senior production security audits and full-stack refactors. Entry-level prompt hobbyists ($15–$35/hr) should be avoided for customer-facing apps due to frequent Broken Object-Level Authorization (BOLA) and exposed API secret vulnerabilities.
+
+### [Connect Retell AI to n8n (2026): Custom Functions, Calls & Webhooks](https://stackrescue.dev/posts/connect-retell-ai-to-n8n/)
+- **Topic:** `ai-agents` · **Updated:** 2026-12-27
+- **Quick Answer:** To connect Retell AI to n8n cleanly in 2026, wire three distinct integration paths depending on call timing: (1) mid-call Custom Functions use an active n8n POST Webhook paired with a Respond to Webhook node returning concise JSON (for example, { \"response\": \"...\" }) fast so the voice agent speaks results without dead air, (2) outbound calls use an n8n HTTP Request node calling POST https://api.retellai.com/v2/create-phone-call with Bearer auth, from_number, to_number, and retell_llm_dynamic_variables, and (3) post-call webhooks (call_ended / call_analyzed) turn on Raw Body in n8n to verify X-Retell-Signature before logging transcripts to your CRM.
 
 ### [How to Fix a Vibe-Coded App for Production: 5-Step Rescue & Costs](https://stackrescue.dev/posts/fix-vibe-coded-app/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-03
