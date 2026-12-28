@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (53)
+## Published Technical Guides & Pricing Benchmarks (54)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -125,6 +125,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [LangGraph vs n8n (2026): Agent Pricing, Self-Hosting & Use Cases](https://stackrescue.dev/posts/langgraph-vs-n8n/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-17
 - **Quick Answer:** Choose LangGraph when you need a code-first Python or TypeScript graph engine for cyclic multi-agent reasoning, durable state checkpoints, and granular version control—free as an MIT library locally, or $39/seat/month plus metered compute/trace usage on LangSmith Plus for managed cloud Agent Servers (with VPC self-hosting gated behind Enterprise). Choose n8n when connecting 1,000+ SaaS apps and webhooks quickly via visual workflows, paying $20–$60/month on n8n Cloud or just $5–$15/month on a self-hosted Community Edition VPS with unlimited executions.
+
+### [Lovable Cloud to Supabase Migration (2026): DB, Auth & Storage Guide](https://stackrescue.dev/posts/lovable-cloud-to-supabase-migration/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-28
+- **Quick Answer:** To execute a clean Lovable Cloud to Supabase migration in 2026 with zero lost users or broken auth, follow six steps during a brief write freeze: (1) sync your code to GitHub, (2) export your PostgreSQL custom-format .backup from Lovable -> Stack -> Lovable Cloud -> Advanced Settings (which includes tables, RLS, triggers, and auth.users bcrypt password hashes), (3) restore the archive into your own Supabase project via pg_restore or Supabase CLI migrations, (4) manually copy Storage buckets (not included in DB dumps), (5) deploy supabase/functions and re-enter Edge Function secrets + OAuth provider credentials, and (6) remove Lovable Cloud and reconnect your standalone Supabase project with updated VITE_SUPABASE_URL and VITE_SUPABASE_PUBLISHABLE_KEY.
 
 ### [Lovable Cloud vs Supabase Pricing (2026): Real Costs & Lock-In](https://stackrescue.dev/posts/lovable-cloud-vs-supabase-pricing/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-21
