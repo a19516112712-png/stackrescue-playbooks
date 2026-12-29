@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (54)
+## Published Technical Guides & Pricing Benchmarks (55)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -69,6 +69,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Base44 Stripe Webhook (2026 Fix): 400 Signature & Service Role Errors](https://stackrescue.dev/posts/base44-stripe-webhook/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-25
 - **Quick Answer:** To wire a Base44 Stripe webhook reliably inside a Base44 Deno backend function in 2026, fix four exact traps in order: (1) read the untouched raw payload via await req.text() (never req.json()) before verification, (2) call await stripe.webhooks.constructEventAsync(...) with Stripe.createSubtleCryptoProvider() because synchronous constructEvent() crashes inside Deno, (3) store the endpoint-specific whsec_... signing secret in Base44 Environment Secrets (separate values for Test vs. Live mode), and (4) perform database writes using base44.asServiceRole.entities because incoming Stripe POST requests carry no logged-in user session.
+
+### [Base44 to Supabase Migration (2026): Replace @base44/sdk & Entities](https://stackrescue.dev/posts/base44-to-supabase-migration/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-29
+- **Quick Answer:** A Base44 to Supabase migration in 2026 is not a one-click database transfer because Base44 GitHub exports give you the React/Vite frontend and entity schemas without Base44's managed database runtime or proprietary @base44/sdk backend. Execute the exit in five clean steps: (1) enable Builder-tier GitHub sync and clone your repo, (2) translate Base44 entity schemas into PostgreSQL tables with strict Row-Level Security (RLS) inside your new Supabase project, (3) swap @base44/sdk queries and base44.auth calls to native @supabase/supabase-js (or a temporary compatibility shim), (4) export/import CSV/JSON data plus Storage files and port Deno backend functions to Supabase Edge Functions, and (5) deploy your frontend to Vercel or Cloudflare with updated VITE_SUPABASE_* keys.
 
 ### [Bolt.new Error 500: 5 Proven Fixes for WebContainer, Supabase & Netlify](https://stackrescue.dev/posts/bolt-new-error-500/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-06
