@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (55)
+## Published Technical Guides & Pricing Benchmarks (56)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -233,6 +233,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Supabase 500 Error (2026 Fix): Auth Email, Delete User & RLS Loops](https://stackrescue.dev/posts/supabase-500-error/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-14
 - **Quick Answer:** A Supabase 500 error almost always comes from one of four backend triggers: Supabase's built-in test email sender hitting its 2-emails/hour or team-only limit ('Error sending confirmation email'), missing ON DELETE CASCADE foreign keys blocking user deletion ('Database error deleting user'), Row-Level Security infinite recursion (PostgreSQL error 42P17) querying the same table, or a stale PostgREST schema cache. Check Dashboard -> Logs (Auth & Postgres) to isolate the exact error and apply the targeted SQL or SMTP fix.
+
+### [Supabase Edge Function CORS Error (2026): OPTIONS & Masked 500 Fix](https://stackrescue.dev/posts/supabase-edge-function-cors-error/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-29
+- **Quick Answer:** A Supabase Edge Function CORS error ('blocked by CORS policy' / 'No Access-Control-Allow-Origin header') almost always happens for one of four exact reasons in 2026: (1) your Deno handler forgets to intercept HTTP OPTIONS preflight at the very top before calling await req.json(), (2) Access-Control-Allow-Headers omits Supabase's client headers (authorization, x-client-info, apikey, content-type), (3) your catch block or 400/500 error response omits corsHeaders—causing Chrome to mask a real server crash as a CORS block, or (4) you edited locally without redeploying via supabase functions deploy. Import Supabase's built-in corsHeaders from npm:@supabase/supabase-js@^2/cors and attach them to every response path.
 
 ### [Supabase RLS Error (42501): Fix Insert, Select & Storage Policy Blocks](https://stackrescue.dev/posts/supabase-rls-error/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-13
