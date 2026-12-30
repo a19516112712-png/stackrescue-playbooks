@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (56)
+## Published Technical Guides & Pricing Benchmarks (57)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -85,6 +85,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Connect Retell AI to n8n (2026): Custom Functions, Calls & Webhooks](https://stackrescue.dev/posts/connect-retell-ai-to-n8n/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-27
 - **Quick Answer:** To connect Retell AI to n8n cleanly in 2026, wire three distinct integration paths depending on call timing: (1) mid-call Custom Functions use an active n8n POST Webhook paired with a Respond to Webhook node returning concise JSON (for example, { \"response\": \"...\" }) fast so the voice agent speaks results without dead air, (2) outbound calls use an n8n HTTP Request node calling POST https://api.retellai.com/v2/create-phone-call with Bearer auth, from_number, to_number, and retell_llm_dynamic_variables, and (3) post-call webhooks (call_ended / call_analyzed) turn on Raw Body in n8n to verify X-Retell-Signature before logging transcripts to your CRM.
+
+### [Cursor MCP Not Working (2026): Fix Client Closed, Red/Yellow Dots](https://stackrescue.dev/posts/cursor-mcp-not-working/)
+- **Topic:** `ai-agents` · **Updated:** 2026-12-30
+- **Quick Answer:** When Cursor MCP is not working—showing 'Client closed' (-32000), a red/yellow dot, or '0 tools enabled' in 2026—fix five root causes in exact order: (1) on Windows, wrap npx inside cmd /c (command: 'cmd', args: ['/c', 'npx', '-y', '...']) because npx.cmd fails direct stdio spawn, (2) on macOS/Linux, pass absolute node/binary paths and explicit 'env' secrets in .cursor/mcp.json because Cursor GUI ignores shell/nvm PATH, (3) eliminate any console.log() or print() writing to stdout (use stderr only) so JSON-RPC framing never breaks, (4) pre-install slow npx packages globally to stop cold-start yellow-dot timeouts, and (5) switch chat to Agent Mode, fully quit Cursor (Cmd+Q), and start a fresh chat.
 
 ### [How to Fix a Vibe-Coded App for Production: 5-Step Rescue & Costs](https://stackrescue.dev/posts/fix-vibe-coded-app/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-03
