@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (57)
+## Published Technical Guides & Pricing Benchmarks (58)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -81,6 +81,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Claude Code Developer for Hire (2026): $40–$150/hr Rates & Vetting](https://stackrescue.dev/posts/claude-code-developer-for-hire/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-11-30
 - **Quick Answer:** In 2026, hiring a Claude Code developer or vibe-coding rescue engineer typically costs $40–$75/hour for mid-level bug fixes (Supabase RLS, Stripe webhooks, auth, deployment) and $80–$150+/hour for senior production security audits and full-stack refactors. Entry-level prompt hobbyists ($15–$35/hr) should be avoided for customer-facing apps due to frequent Broken Object-Level Authorization (BOLA) and exposed API secret vulnerabilities.
+
+### [Claude Code MCP Setup (2026): claude mcp add, .mcp.json & OAuth Fix](https://stackrescue.dev/posts/claude-code-mcp-setup/)
+- **Topic:** `ai-agents` · **Updated:** 2026-12-30
+- **Quick Answer:** To complete a clean Claude Code MCP setup in 2026, choose your transport and scope deliberately: run claude mcp add --transport http --scope project <name> <url> for hosted remote servers, or claude mcp add --scope project <name> -- npx -y <package> for local stdio tools (using -- before command arguments). Adding --scope project writes a shareable .mcp.json in your repository root instead of your private ~/.claude.json. Verify connectivity with claude mcp list and interactive /mcp inside chat (to complete OAuth logins), and on Windows use absolute paths or cmd /c with escaped backslashes to avoid spawn ENOENT errors.
 
 ### [Connect Retell AI to n8n (2026): Custom Functions, Calls & Webhooks](https://stackrescue.dev/posts/connect-retell-ai-to-n8n/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-27
