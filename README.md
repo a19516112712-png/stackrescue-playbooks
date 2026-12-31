@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (58)
+## Published Technical Guides & Pricing Benchmarks (59)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -182,7 +182,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 - **Topic:** `n8n-make` · **Updated:** 2026-12-14
 - **Quick Answer:** The main difference in Make.com vs. n8n pricing is the billing unit. Make.com (Free $0 for 1,000 credits, Core ~$10.59–$16/mo, Pro ~$18.82–$28/mo, Teams ~$34–$51/mo at 10,000 base credits) charges 1 credit per module action—including polling checks and loop iterations. n8n bills per full workflow execution regardless of step count (n8n Cloud Starter €20–€24/mo for 2,500 executions; Pro €50–€60/mo for 10,000 executions; Community Edition $0 software on an $8–$15/mo VPS with unlimited executions). Under 10,000 credits/month, Make.com stays cheaper and simpler; above 50,000 monthly operations or heavy loops, self-hosted n8n cuts recurring bills sharply.
 
-### [Make.com Webhook Not Working? Fix 410, 400 Queue & Timeout Errors](https://stackrescue.dev/posts/make-com-webhook-not-working/)
+### [Make.com Webhook Not Working (2026 Fix): 410, 400 Queue & Timeout](https://stackrescue.dev/posts/make-com-webhook-not-working/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-07
 - **Quick Answer:** When a Make.com webhook stops working, check five official platform limits first: confirm the scenario toggle is ON (webhooks disconnected for more than 5 days deactivate permanently with HTTP 410 Gone), inspect the webhook queue for HTTP 400 Queue is full errors caused by auto-disabled scenarios or burst traffic above ~300 requests per 10 seconds, keep incoming payloads under Make's hard 5 MB limit, return a Webhook Response within 40 seconds, and click Re-determine data structure whenever new JSON fields fail to map. Scoped freelance Make.com webhook fixes typically start around $140.
 
@@ -249,6 +249,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Supabase RLS Error (42501): Fix Insert, Select & Storage Policy Blocks](https://stackrescue.dev/posts/supabase-rls-error/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-13
 - **Quick Answer:** A Supabase RLS error—such as 'new row violates row-level security policy' (PostgreSQL 42501 / HTTP 403) or PGRST116—usually happens for one of three reasons: you enabled RLS without creating matching INSERT and SELECT policies, your frontend calls .insert().select() or .upload(..., { upsert: true }) without granting both SELECT and UPDATE policies alongside INSERT, or user_id is missing/null against an auth.uid() = user_id rule. Add explicit WITH CHECK / USING policies, set DEFAULT auth.uid(), or generate clean policies via a free RLS generator. Scoped fixes run $50–$450.
+
+### [Supabase Select Returns Empty Array [] (2026 Fix): RLS & JWT](https://stackrescue.dev/posts/supabase-select-returns-empty-array/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-31
+- **Quick Answer:** When a Supabase .select() query returns HTTP 200 with { data: [], error: null } even though rows clearly exist in the Table Editor, Row-Level Security (RLS) is almost always silently filtering out every row. Because Postgres RLS acts like an invisible WHERE clause and the Supabase SQL Editor bypasses RLS as the postgres superuser, client apps see [] whenever a FOR SELECT policy is missing, a query runs as anon before auth.uid() hydrates, or a joined foreign-key table lacks its own SELECT policy. Add explicit SELECT USING policies and verify auth.jwt()—or book a scoped $50–$450 fix.
 
 ### [Supabase Storage RLS Error (2026 Fix): storage.objects & upsert: true](https://stackrescue.dev/posts/supabase-storage-rls-error/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-19
