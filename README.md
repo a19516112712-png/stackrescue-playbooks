@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (59)
+## Published Technical Guides & Pricing Benchmarks (60)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -229,6 +229,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [n8n WhatsApp Webhook Verify Token (2026): Fix Meta hub.challenge](https://stackrescue.dev/posts/n8n-whatsapp-webhook-verify-token/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-27
 - **Quick Answer:** To resolve an n8n WhatsApp webhook verify token failure ('The callback URL or verify token couldn't be validated' / Meta error #2200) in 2026, match Meta's exact GET handshake rules: (1) toggle your n8n workflow Active and paste the permanent Production URL (/webhook/..., never /webhook-test/...), (2) if using the native WhatsApp Trigger node, enter any strong token string in Meta's Verify Token field while Active—n8n responds automatically, (3) if using a generic Webhook node, enable Allow Multiple HTTP Methods (GET + POST), verify hub.verify_token, and connect a Respond to Webhook node set to Text (plain text, never JSON) returning ={{ $json.query['hub.challenge'] }}, and (4) ensure valid HTTPS SSL with no 301/302 redirects and subscribe to the 'messages' field.
+
+### [Replit Custom Domain Not Working (2026 Fix): Stuck SSL & DNS](https://stackrescue.dev/posts/replit-custom-domain-not-working/)
+- **Topic:** `vibe-coding` · **Updated:** 2026-12-31
+- **Quick Answer:** When a Replit custom domain stops working or stays stuck on 'Verifying' / SSL pending, four DNS conflicts cause almost every failure: Cloudflare Proxy mode is left on Orange Cloud instead of DNS Only (Grey Cloud), leftover AAAA (IPv6) or duplicate registrar parking A records intercept Let's Encrypt validation, the permanent replit-verify TXT record is missing or mis-scoped, or the app was not republished after re-linking the domain. Switch Cloudflare to Grey Cloud, delete all AAAA and extra A records, keep the replit-verify TXT record permanently, reconnect and republish—or book a scoped $25–$50 DNS/SSL fix.
 
 ### [Retell AI API Pricing (2026): Per-Minute Stack, Add-Ons & Hidden Fees](https://stackrescue.dev/posts/retell-ai-api-pricing/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-22
