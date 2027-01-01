@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (60)
+## Published Technical Guides & Pricing Benchmarks (61)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -185,6 +185,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [Make.com Webhook Not Working (2026 Fix): 410, 400 Queue & Timeout](https://stackrescue.dev/posts/make-com-webhook-not-working/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-07
 - **Quick Answer:** When a Make.com webhook stops working, check five official platform limits first: confirm the scenario toggle is ON (webhooks disconnected for more than 5 days deactivate permanently with HTTP 410 Gone), inspect the webhook queue for HTTP 400 Queue is full errors caused by auto-disabled scenarios or burst traffic above ~300 requests per 10 seconds, keep incoming payloads under Make's hard 5 MB limit, return a Webhook Response within 40 seconds, and click Re-determine data structure whenever new JSON fields fail to map. Scoped freelance Make.com webhook fixes typically start around $140.
+
+### [n8n Cloudflare Tunnel Webhook (2026 Setup & 502/403/524 Fix)](https://stackrescue.dev/posts/n8n-cloudflare-tunnel-webhook/)
+- **Topic:** `n8n-make` · **Updated:** 2027-01-01
+- **Quick Answer:** To make n8n webhooks work reliably behind a Cloudflare Tunnel (cloudflared), configure four settings together: set N8N_WEBHOOK_URL=https://n8n.yourdomain.com/ (replacing deprecated WEBHOOK_URL) and N8N_PROXY_HOPS=1 in Docker Compose, recreate the container with docker compose up -d, point the Tunnel Public Hostname to http://n8n:5678 when cloudflared runs inside Docker (not localhost:5678, which causes 502 Bad Gateway), and add a Cloudflare Access Bypass rule for /webhook/* if Zero Trust protects your editor UI. Scoped Cloudflare + n8n webhook fixes typically run $25–$100.
 
 ### [n8n Discord Webhook Error (2026 Fix): 400, 429 & 50035 JSON Limits](https://stackrescue.dev/posts/n8n-discord-webhook-error/)
 - **Topic:** `n8n-make` · **Updated:** 2026-12-20
