@@ -28,7 +28,7 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 | [`templates/n8n-webhook-curl-diagnostics.sh`](templates/n8n-webhook-curl-diagnostics.sh) | 3-step localhost vs. HTTPS & CORS `curl` diagnostic | [Webhook Config Generator](https://stackrescue.dev/tools/n8n-webhook-config-generator/) |
 | [`templates/make-to-n8n-migration-playbook.md`](templates/make-to-n8n-migration-playbook.md) | Make credits vs. n8n executions & migration brief | [Make vs. n8n Calculator](https://stackrescue.dev/tools/make-vs-n8n-cost-calculator/) |
 
-## Published Technical Guides & Pricing Benchmarks (63)
+## Published Technical Guides & Pricing Benchmarks (65)
 
 ### [AI Agent Automation Rate (2026): Real Resolution Benchmarks & Pricing](https://stackrescue.dev/posts/ai-agent-automation-rate/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-08
@@ -53,6 +53,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [AI Voice Agent Cost Per Minute (2026): Vapi, Retell & OpenAI](https://stackrescue.dev/posts/ai-voice-agent-cost/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-14
 - **Quick Answer:** In 2026, a production AI phone voice agent costs $0.07 to $0.31 per connected minute all-in—never just the headline $0.05 platform fee. Vapi bills $0.05/min hosting plus pass-through STT, LLM, TTS, and Twilio transport (~$0.10–$0.30+/min total); Retell AI bills $0.055/min infra plus chosen voice and LLM (~$0.07–$0.31/min, typically ~$0.11–$0.13/min); ElevenLabs bills $0.08/min for voice agents plus external LLM/telephony; and OpenAI Realtime API averages $0.05–$0.24/min depending on -mini models and prompt caching. Fixed custom builds range from $150–$1,800+.
+
+### [Base44 Custom Domain Not Working (2026 Fix): Stuck SSL & DNS](https://stackrescue.dev/posts/base44-custom-domain-not-working/)
+- **Topic:** `vibe-coding` · **Updated:** 2027-01-02
+- **Quick Answer:** When a Base44 custom domain stops working or stays stuck on 'pending verification' / SSL issuance, five issues explain nearly every failure: the app is still on Base44's Free plan (custom domains require Starter or higher), Cloudflare Proxy is left on Orange Cloud instead of DNS Only (Grey Cloud), root @ or www records do not match Base44's exact A/ANAME (commonly 216.24.57.1 or base44.onrender.com) and www CNAME (base44.onrender.com), leftover AAAA (IPv6) or restrictive CAA records block automated SSL issuance, or the registrar has a clientHold lock. Clean up DNS, verify via dig, or book a $25–$50 DNS/SSL fix.
 
 ### [Base44 Error 500 (2026 Fix): Internal Server Error & Function Crashes](https://stackrescue.dev/posts/base44-error-500/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-24
@@ -137,6 +141,10 @@ Curated open troubleshooting checklists, 2026 market pricing benchmarks, and fre
 ### [LangGraph vs n8n (2026): Agent Pricing, Self-Hosting & Use Cases](https://stackrescue.dev/posts/langgraph-vs-n8n/)
 - **Topic:** `ai-agents` · **Updated:** 2026-12-17
 - **Quick Answer:** Choose LangGraph when you need a code-first Python or TypeScript graph engine for cyclic multi-agent reasoning, durable state checkpoints, and granular version control—free as an MIT library locally, or $39/seat/month plus metered compute/trace usage on LangSmith Plus for managed cloud Agent Servers (with VPC self-hosting gated behind Enterprise). Choose n8n when connecting 1,000+ SaaS apps and webhooks quickly via visual workflows, paying $20–$60/month on n8n Cloud or just $5–$15/month on a self-hosted Community Edition VPS with unlimited executions.
+
+### [Lovable Blank Screen Fix (2026): White Preview & Deploy Crash](https://stackrescue.dev/posts/lovable-blank-screen/)
+- **Topic:** `vibe-coding` · **Updated:** 2027-01-02
+- **Quick Answer:** A Lovable blank white screen—either inside the editor preview or on a live custom domain/Vercel deploy—almost always means an uncaught JavaScript runtime crash prevented React from mounting. Open Chrome DevTools (F12 -> Console) and inspect the very first red error: in the Lovable preview, it is usually a broken component export ('Element type is invalid') or a React Context hook called outside its Provider; on a live deploy when preview still works, it is usually missing VITE_SUPABASE_URL / VITE_SUPABASE_ANON_KEY environment variables or unconfigured Supabase Auth Redirect URLs. Revert via Version History, paste the exact error surgically, or book a $50 rescue sprint.
 
 ### [Lovable Cloud to Supabase Migration (2026): DB, Auth & Storage Guide](https://stackrescue.dev/posts/lovable-cloud-to-supabase-migration/)
 - **Topic:** `vibe-coding` · **Updated:** 2026-12-28
